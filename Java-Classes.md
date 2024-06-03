@@ -10,7 +10,8 @@ For example, the Acquisition subsystem consists of all the parts of the robot us
 
 (a very simplified acquisition class)
 
-`public class Acquisition {
+`
+public class Acquisition {
     private static Motor intakeMotor = new Motor();
     private static Sensor acquisitionLaser = new Sensor();
 
