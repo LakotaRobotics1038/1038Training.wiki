@@ -15,6 +15,9 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
 `
  public class Acquisition {
 
+    
+ public class Acquisition {
+
     private static Motor intakeMotor = new Motor();
     private static Sensor acquisitionLaser = new Sensor();
 
@@ -22,5 +25,8 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
          intakeMotor.set(speed);
      }
  }
+ }
+ 
+
 `
 `
