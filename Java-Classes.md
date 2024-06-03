@@ -13,10 +13,12 @@ For example, the Acquisition subsystem consists of all the parts of the robot us
 
 
  public class Acquisition {
-     private static Motor intakeMotor = new Motor();
-     private static Sensor acquisitionLaser = new Sensor();
 
-     public void acquire() {
+    private static Motor intakeMotor = new Motor();
+    private static Sensor acquisitionLaser = new Sensor();
+
+    public void acquire() {
          intakeMotor.set(speed);
      }
+ }
 `
