@@ -14,6 +14,8 @@ In addition, variables can also contain **objects** like the ones we make using 
 
 ### Access
 
+Varialbes are also afectd by a concept called **scope**.
+
 ## FRC Usage of Variables
 variabeels are yoused all the ime
 
