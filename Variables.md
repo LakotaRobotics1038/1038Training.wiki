@@ -2,6 +2,7 @@
 
 
 ## Declaring a variable
+[how to declare variable]
 
 ### Type
 
