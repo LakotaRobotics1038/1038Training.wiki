@@ -16,15 +16,15 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
 
 `
 
- public class Acquisition {
+    public class Acquisition {
 
-    private static Motor intakeMotor = new Motor();
-    private static Sensor acquisitionLaser = new Sensor();
+       private static Motor intakeMotor = new Motor();
+       private static Sensor acquisitionLaser = new Sensor();
 
-    public void acquire() {
-         intakeMotor.set(speed);
-     }
- }
+       public void acquire() {
+            intakeMotor.set(speed);
+        }
+    }
  
 
 `
