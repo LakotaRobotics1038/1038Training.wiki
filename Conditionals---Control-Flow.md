@@ -55,8 +55,5 @@ or else make pancakes
     }
 
 Loops are another type of control flow, but they were covered sepeartely in the loops category
-
-[xyz]
-
 ## Practice Project
 
