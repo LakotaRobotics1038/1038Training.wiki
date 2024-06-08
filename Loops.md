@@ -15,9 +15,7 @@ An example of this would be while you have more than 1 cup of cookie dough you m
     }
 
 for loops are 
-[while]
 
-
-## [robot code uses]
+# robot code uses
 
 # Practice Project
