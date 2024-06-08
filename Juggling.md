@@ -1,2 +1,2 @@
 ![image](https://github.com/LakotaRobotics1038/1038Training/assets/115355881/b9fdd5aa-4eaa-484d-b14a-85d1515e6955)
-![image](https://github.com/LakotaRobotics1038/1038Training/assets/115355881/470299d7-926b-4783-9069-38b2fd36d3bb)
+![image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.co.uk%2Fpin%2F3ball-juggling-milss-mess-gif-3balljuggling-milssmess-juggling-discover-share-gifs--234327986852236358%2F&psig=AOvVaw38ghU2Xobjmt0Qht37QqmJ&ust=1717943000817000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLDStsSazIYDFQAAAAAdAAAAABAE)
