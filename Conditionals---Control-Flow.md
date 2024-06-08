@@ -13,6 +13,7 @@ A conditional is a code statement that ask if one thing is true then do another 
 *   `>=` - greater than or equal to
 *   `<=` - lesser than or equal to
 
+### if statements
 An if/then statement are types of conditionals 
 
     if(conditional) {
@@ -25,6 +26,7 @@ An example of this would be, if I have peanut butter and bread, make a peanut bu
         makeSandwich();
     }
 
+### if/else statements
 An if/else statement are the same thing as if/then statemtns except its multiple combined
 
     if(conditional) {
@@ -55,6 +57,7 @@ When making an if/else statement you can add as many or as little else if statem
         makePancakes();
      }
 
+### switch/case statements
 A switch case is like a fancy if else statemnt so you can write if else statements easily
 The subject is first evaluated, then it will go through the cases and see if there is a match, if there is
 it will do the code that follows the case. Default is what happens when no case works it is optional
