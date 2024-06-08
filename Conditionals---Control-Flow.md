@@ -5,12 +5,11 @@ An example of this would be, if I have peanut butter and bread, make a peanut bu
 `
 ( very simplified conditional statement)
 
-`
+
     if(peanutButter && Bread) {
         makeSandwich();
-
     }
-`
+
 
 `
 
