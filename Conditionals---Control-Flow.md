@@ -22,6 +22,12 @@ if you dont then make pancakes
 
 When making an if/else statement you can add as many or as little else if statemtnts as you want even doing 0
 
+   if(peanutButter && Bread) {
+      makePeanutButterSandwich();
+   } else {
+      makePancakes();
+   }
+
 A switch case is like a fancy if else statemnt so you can write if else statements easily
 An example of this would be if you have jelly, make a jelly sandwich, if you have peanut butter make a peanut butter sandwich,
 or else make pancakes
