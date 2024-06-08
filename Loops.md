@@ -10,9 +10,9 @@ while loops are the simplist, they are while one thing is true it does another t
     }
 An example of this would be while you have more than 1 cup of cookie dough you make more cookies
 
-   while(cupsOfCookieDough > 1) {
-      makeCookies();
-   }
+    while(cupsOfCookieDough > 1) {
+       makeCookies();
+    }
 
 for loops are 
 [while]
