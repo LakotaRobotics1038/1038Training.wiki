@@ -1,6 +1,19 @@
 ## Main Lesson
+A conditional is a code statement that ask if one thing is true then do another thing.
 
-An if/then statement are conditionals that ask if one thing is true then do another thing.
+### Different operators that are often used in conditionals
+
+  && - and
+  || - or
+  ! - not
+  == - equals
+  != - not equal
+  > - greater than
+  < - lesser than
+  >= - greater than or equal to
+  <= - lesser than or equal to
+
+An if/then statement are types of conditionals 
 An example of this would be, if I have peanut butter and bread, make a peanut butter sandwich 
 
     if(peanutButter && bread) {
