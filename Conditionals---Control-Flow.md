@@ -8,9 +8,9 @@ A conditional is a code statement that ask if one thing is true then do another 
 *   ! - not
 *   == - equals
 *   != - not equal
-*   > - greater than
+*   `>` - greater than
 *   < - lesser than
-*   >= - greater than or equal to
+*   `>=` - greater than or equal to
 *   <= - lesser than or equal to
 
 An if/then statement are types of conditionals 
