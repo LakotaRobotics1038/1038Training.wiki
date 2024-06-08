@@ -16,7 +16,26 @@ An example of this would be while you have more than 1 cup of cookie dough you m
        makeCookies();
     }
 
-for loops are 
+for loops are loops used when the number of times that you have been through the loop is important
+There is a varaible called i included in most but it may also be named k or j, this varaible usually
+the number of times you've been through the loop but could also be the number of times you have left or another number
+the i++ or i-- is iteritive, so everytime you go through the loop the i is changed by a value of 1 either greater or less 
+
+     for(int i = 0; i < 10; i++) {
+          code;
+     }
+
+An example of this is that you could want to make 10 sandwiches
+
+     for(int i = 0; i < 10; i++) {
+          makeSandwich();
+     }
+
+Another way you could do it is
+
+     for(int i = 10; i > 0; i--) {
+          makeSandwich();
+     }
 
 # robot code uses
 
