@@ -13,7 +13,7 @@
 &emsp;&emsp;// Code
 &emsp;}
 }</code></pre>
-<h2>What are Some Commonly Used Java Methods?</h2>
+<h2>What are Some Commonly Used FRC Java Methods?</h2>
 <h4>Drive method for drivetrain</h4>
 <pre><code>public void drive(double xSpeed, double ySpeed, double rot, boolean fieldRelative) {
 &emsp;xSpeed *= DriveConstants.kMaxSpeedMetersPerSecond;
