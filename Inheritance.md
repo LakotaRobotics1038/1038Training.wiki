@@ -8,10 +8,10 @@ Suggest you designed an object called bee, the bee has a bunch of attributes lik
 Using inheritance is quick, all you do is put the extend keyword on a class's declaration and the class that you wish to be the parent
 
 
-`public class SweatBee extend Bee {
-
-
-}`
+    public class SweatBee extend Bee {
+    
+    
+    }
 
 
 By doing this you give the class SweatBee access to all the protected, public, and default attributes and behaviors of Bee.
