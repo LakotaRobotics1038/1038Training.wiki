@@ -1,4 +1,3 @@
-<br />
 <p>A method is a block of code that runs when called. You are able to pass data to a method in the form of parameters.</p>
 <pre><code>static void MethodName(parameter) {
     // Insert Code Here:
