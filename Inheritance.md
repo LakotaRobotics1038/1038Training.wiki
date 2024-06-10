@@ -11,4 +11,4 @@ Using inheritance is quick, all you do is put the extend
 ### 
 `}`
 ### 
-By doing this you give the class SweatBee access to all the protected, public, and defualt attributes and behaviors of Bee.
+By doing this you give the class SweatBee access to all the protected, public, and default attributes and behaviors of Bee.
