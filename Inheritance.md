@@ -8,7 +8,7 @@ Suggest you designed an object called bee, the bee has a bunch of attributes lik
 Using inheritance is quick, all you do is put the extend
 ### 
 `public class SweatBee extend Bee {`
-``
+### 
 `}`
 ### 
 By doing this you give the class SweatBee access to all the protected, public, and defualt attributes and behaviors of Bee.
