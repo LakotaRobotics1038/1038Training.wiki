@@ -27,7 +27,7 @@ When you make a child class extend a parent class you make the child class share
     } else {
        System.out.println("Why in the world are they called sweat BEES!");
     }
-Of course the if statement will always print true due to the fact sweatBees are in fact a type of bee...(I double checked). But this can help if you're designing an object to take in specific classes, like a zoo_exhibit only accepting animals from the felis genus
+Of course the if statement will always print true due to the fact Sweat Bees are in fact a type of bee...(I double checked). But this can help if you're designing an object to take in specific classes, like a zoo exhibit only accepting animals from the felis genus.
 
 
 ### Defining the Hive
