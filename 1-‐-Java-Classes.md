@@ -7,6 +7,7 @@ Java classes have both **properties** (variables) and **actions** (methods).
   - In that file type the following code
 
      class Example {
+      
      }
 
 The important parts of the above java class:
