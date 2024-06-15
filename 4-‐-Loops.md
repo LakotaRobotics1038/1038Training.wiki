@@ -1,4 +1,4 @@
-# Loops
+1. # Loops
 Loops are features used to run through the same block of code multiple times. 
 
 There are two main types of loops, while loops and for loops for our purposes we mostly
