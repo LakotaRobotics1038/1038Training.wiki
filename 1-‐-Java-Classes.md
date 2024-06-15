@@ -6,8 +6,8 @@ Java classes have both **properties** (variables) and **actions** (methods).
   - Create a file called Example.java
   - In that file type the following code
 
-    class Example {
-    }
+     class Example {
+     }
 
 The important parts of the above java class:
   - Name your class followed by .java (.java is what java looks for to make your class)
