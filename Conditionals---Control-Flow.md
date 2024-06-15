@@ -22,12 +22,15 @@ An if/then statement are types of conditionals
 
 An example of this would be, if I have peanut butter and bread, make a peanut butter sandwich 
 
+    boolean peanutButter = true or false based on having peanut butter or not;
+    boolean bread = true or false based on having bread or not;
+
     if(peanutButter && bread) {
         makeSandwich();
     }
 
 ### if/else statements
-An if/else statement are the same thing as if/then statemtns except its multiple combined
+An if/else statement are the same thing as if/then statements except its multiple combined
 
     if(conditional) {
         result;
