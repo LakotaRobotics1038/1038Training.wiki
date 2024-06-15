@@ -3,8 +3,17 @@
 Java classes have both **properties** (variables) and **actions** (methods).
 
 [how to make a class]
+    - Create a file called Example.java
+    - In that file type the following code
 
+    class Example {
+    }
 
+The important parts of the above java class:
+  - Name your class followed by .java (.java is what java looks for to make your class)
+  - add the keyword class to the start so java knows that you are making a class
+  - follow it with the same name as your file
+  - add curly braces to outline the class
 ## Java classes for FRC are often used to create **subsystems**.
 
 Subsystems are different mechanisms or parts of the robot. 
