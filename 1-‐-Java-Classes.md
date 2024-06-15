@@ -3,8 +3,8 @@
 Java classes have both **properties** (variables) and **actions** (methods).
 
 [how to make a class]
-    - Create a file called Example.java
-    - In that file type the following code
+  - Create a file called Example.java
+  - In that file type the following code
 
     class Example {
     }
