@@ -14,6 +14,8 @@ The important parts of the above java class:
   - add the keyword class to the start so java knows that you are making a class
   - follow it with the same name as your file
   - add curly braces to outline the class
+
+
 ## Java classes for FRC are often used to create **subsystems**.
 
 Subsystems are different mechanisms or parts of the robot. 
@@ -34,7 +36,3 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
             intakeMotor.set(speed);
         }
     }
- 
-
-`
-`
