@@ -15,8 +15,8 @@
 }</code></pre>
 <h2>What are Some Commonly Used FRC Java Methods?</h2>
 
-<h4> Each motor in a **subsystem** will usually have a simple run method </h4>
-<pre><code> public void runIntakeMotor(double speed) {
+<h4> Each motor in a subsystem will usually have a simple run method </h4>
+<pre><code>public void runIntakeMotor(double speed) {
 &emsp;intakeMotor.set(speed);
 }
 
@@ -24,6 +24,10 @@ public void runSushiMotor () {
 &emsp;sushiMotor.set(Constants.motorSpeed);
 }
 </code></pre>
+
+These are two examples of **run** methods that two different motors might use. In both cases, they return nothing. However the first method **passes in a parameter** so that the speed can be variable. The second method, on the other hand does not pass in a parameter. This is because the statement run by the method uses a **constant variable**. These constant variables are often used for things like motor speed, which do not need to change. 
+
+
 
 <h4>Drive method for drivetrain</h4>
 <pre><code>public void drive(double xSpeed, double ySpeed, double rot, boolean fieldRelative) {
