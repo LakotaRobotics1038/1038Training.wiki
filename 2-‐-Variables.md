@@ -7,21 +7,21 @@ When declaring a variable the very first thing that you write is the accessor ty
    2. Protected - Only the class and it's children
    3. Public - Anyone can access it I don't really care
    4. Default - Only classes in this package, if you leave the accessor blank it is default
-
-The next piece of declaring a variable is it's type, there are 8 variable types in Java:
-   1. Int - Holds integers
-   2. Double - Holds a rational number,
-   3. Float - Holds a rational number, needs at the end of number an 
-
     `AccessorType VariableType Name;`
 
 ### Type
 
-The data stored in a variable comes in many different types. 
-
-The 8 primitive types are: byte, short, int, long, float, double, Boolean, and char.
-Examples. char letter ='Q'; Boolean  = false: 
-In addition, variables can also contain **objects** like the ones we make using classes. We can create an **instance variable** of the Acquisition class from earlier
+The data stored in a variable comes in 8 different types
+   1. Int - Holds integers
+   2. Long - Holds beeg integers
+   3. Short - holds smol integers (less than 26 smol)
+   4. Double - Holds a rational number
+   5. Float - Holds a rational number, needs at the end of number an
+   6. Byte - Holds a 8 digits of binary, 128 to -127
+   7. Char - Holds a single character, 'A' 
+   8. Boolean - Holds a true or a false
+In addition, variables can also contain **objects** like the ones we make using classes. We can create an **instance variable** of the Acquisition class from earlier.
+When declaring a variable setting the variable types decides what can be stored in that variable. You can store an 96 in an **int** variable but you can't put 96 in a **boolean**
 
 
 ### Access
