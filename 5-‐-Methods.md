@@ -14,6 +14,17 @@
 &emsp;}
 }</code></pre>
 <h2>What are Some Commonly Used FRC Java Methods?</h2>
+
+<h4> Each motor in a **subsystem** will usually have a simple run method </h4>
+<pre><code> public void runIntakeMotor(double speed) {
+&emsp;intakeMotor.set(speed);
+}
+
+public void runSushiMotor () {
+&emsp;sushiMotor.set(Constants.motorSpeed);
+}
+</code></pre>
+
 <h4>Drive method for drivetrain</h4>
 <pre><code>public void drive(double xSpeed, double ySpeed, double rot, boolean fieldRelative) {
 &emsp;xSpeed *= DriveConstants.kMaxSpeedMetersPerSecond;
