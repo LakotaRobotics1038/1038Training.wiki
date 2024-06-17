@@ -19,17 +19,17 @@ In addition, variables can also contain **objects** like the ones we make using 
 When declaring a variable setting the variable types decides what can be stored in that variable. You can store an 96 in an **int** variable but you can't put 96 in a **boolean**
 
 ### Access
-When declaring a variable you want to 
+When declaring a variable it is important to identify what can access it. You do this by hiding variables using Accessor types there are 4 accessor types:
    1. Private - Only the class the variable is declared in
    2. Protected - Only the class and it's children
-   3. Public - Anyone can access it I don't really care
+   3. Public - Anyone can access it
    4. Default - Only classes in this package, if you leave the accessor blank it is default
     `AccessorType VariableType Name;`
 
-Varialbes are also afectd by a concept called **scope**.
+Using these keywords in java is called encapsulation, this is the process where you hide a variable, method or object from other classes to ensure that specific
 
 ## FRC Usage of Variables
-variabeels are yoused all the ime
+variabeels are yoused all the (l)ime
 
 
 
