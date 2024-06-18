@@ -54,13 +54,12 @@ A mathematical nightmare. While, in mathematical terms, `x = x + 1` makes litera
 
 
 ## FRC Usage of Variables
-When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Crescendo robot's acquisition variables
+When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Crescendo robot's scoring variables
 
 
-    private static CANSparkMax sushiMotor = new CANSparkMax(AcquisitionConstants.sushiMotorPort, MotorType.kBrushless);
-    private static CANSparkMax intakeMotor = new CANSparkMax(AcquisitionConstants.intakeMotorPort,
-            MotorType.kBrushless);
-    private static DigitalInput acqLaser = new DigitalInput(AcquisitionConstants.acqLaserPort);
+    private final CANSparkFlex scoringMotor = new CANSparkFlex(ScoringConstants.scoringMotorPort, MotorType.kBrushless);
+    private final RelativeEncoder scoringEncoder = scoringMotor.getEncoder();
+    private double feedAmpSpeed = ScoringConstants.feedAmpSpeed;
 
-Note that when we declare the variable
+Note that when we declare each one as private to ensure that no other class can access this subsystem's attributes. We also declare the motor and encoders as class variables since the 8 base variable types are nowhere near complex enough to actually use.
 ## Practice Project
