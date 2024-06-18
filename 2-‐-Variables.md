@@ -24,13 +24,35 @@ When declaring a variable it is important to identify what can access it. You do
    2. Protected - Only the class and it's children
    3. Public - Anyone can access it
    4. Default - Only classes in this package, if you leave the accessor blank it is default
-    `AccessorType VariableType Name;`
 
-Using these keywords in java is called encapsulation, this is the process where you hide a variable, method or object from other classes to ensure that specific
 
+Using these keywords in java is called encapsulation, this is the process where you hide a variable, method or object from other classes to keep code clean and avoid random code from being called when it shouldn't.
+
+### Naming
+As long as you don't use special characters (excluding underscore) the code should always compile, of course there is an agreed upon way of writing variables so it is easy for everyone to understand others code.
+   1. Like how classes are capitalized variables are camelCase, where the first letter is lowercase but every word after is capitalized.
+   2. No spaces in variable names, when naming certain constants you will want to use CONSTANT_CASE where each letter is capitalized and there are 
+      underscores in between words
+   3. It is in your best interest not to shorten variables to 1 letter, only when they are temporary as in being declared for methods and loops. If you 
+      must shorten a less than temporary variable it is preferred to use 3 letters. Horizontal -> hor
+
+### Other Commonly used keywords for variables
+There will be times when you want to access a variable without having to instantiate the class it is in like for const files that store a multitude of variables but isn't an object that can be instantiated. For this you use the 'static' keyword which makes it so that the variable it is on can be accessed without having to instantiate a whole class.
+There will also be times when you don't want a variable to be modified. You can ensure the variable stays const by adding the 'final' keyword to the declaration of the variable this makes it so the value it stores can't be changed by any means.
+
+
+## Assigning a Variable a value
+
+    private int x;
+    x = x + 1;
 ## FRC Usage of Variables
-variabeels are yoused all the (l)ime
+When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Cresendo robot's acquisition variables
 
 
+     private static CANSparkMax sushiMotor = new CANSparkMax(AcquisitionConstants.sushiMotorPort, MotorType.kBrushless);
+     private static CANSparkMax intakeMotor = new CANSparkMax(AcquisitionConstants.intakeMotorPort,
+            MotorType.kBrushless);
+     private static DigitalInput acqLaser = new DigitalInput(AcquisitionConstants.acqLaserPort);
 
+Note that when we declare the variable
 ## Practice Project
