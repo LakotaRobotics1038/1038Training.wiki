@@ -7,14 +7,14 @@ When declaring a variable the very first thing that you write is the accessor ty
 ### Type
 
 The data stored in a variable comes in 8 different types
-   1. Int - Holds integers
-   2. Long - Holds beeg integers
-   3. Short - holds smol integers (less than 26 smol)
-   4. Double - Holds a rational number
-   5. Float - Holds a rational number, needs at the end of number an
-   6. Byte - Holds a 8 digits of binary, 128 to -127
-   7. Char - Holds a single character, 'A' 
-   8. Boolean - Holds a true or a false
+   1. Integers `int` - Holds integers
+   2. Longs `long` - Holds beeg integers
+   3. Shorts `short` - holds smol integers (less than 26 smol)
+   4. Doubles `double` - Holds a rational number
+   5. Float 'float' - Holds a rational number, needs at the end of number an
+   6. Byte `byte` - Holds a 8 digits of binary, 128 to -127
+   7. Character `char`- Holds a single character, 'A' 
+   8. Boolean `boolean`- Holds a true or a false
 In addition, variables can also contain **objects** like the ones we make using classes. We can create an **instance variable** of the Acquisition class from earlier.
 When declaring a variable setting the variable types decides what can be stored in that variable. You can store an 96 in an **int** variable but you can't put 96 in a **boolean**
 
@@ -40,19 +40,27 @@ As long as you don't use special characters (excluding underscore) the code shou
 There will be times when you want to access a variable without having to instantiate the class it is in like for const files that store a multitude of variables but isn't an object that can be instantiated. For this you use the 'static' keyword which makes it so that the variable it is on can be accessed without having to instantiate a whole class.
 There will also be times when you don't want a variable to be modified. You can ensure the variable stays const by adding the 'final' keyword to the declaration of the variable this makes it so the value it stores can't be changed by any means.
 
+### Example of declaration:
 
+    private int castingLevel;
+
+This is your average integer, it seems to hold a castingLevel.  
 ## Assigning a Variable a value
 
-    private int x;
+    private int x = 0;
     x = x + 1;
+
+A mathematical nightmare. While, in mathematical terms, `x = x + 1` makes literally zero sense in java, and programming in general, the `=` assign doesn't mean equals it means assign. This means `x` will now equal whatever `x` is plus 1. The process of adding 1 to a variable and reassigning that variable the answer is called iteration and it is used plenty of times in loops.
+
+
 ## FRC Usage of Variables
-When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Cresendo robot's acquisition variables
+When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Crescendo robot's acquisition variables
 
 
-     private static CANSparkMax sushiMotor = new CANSparkMax(AcquisitionConstants.sushiMotorPort, MotorType.kBrushless);
-     private static CANSparkMax intakeMotor = new CANSparkMax(AcquisitionConstants.intakeMotorPort,
+    private static CANSparkMax sushiMotor = new CANSparkMax(AcquisitionConstants.sushiMotorPort, MotorType.kBrushless);
+    private static CANSparkMax intakeMotor = new CANSparkMax(AcquisitionConstants.intakeMotorPort,
             MotorType.kBrushless);
-     private static DigitalInput acqLaser = new DigitalInput(AcquisitionConstants.acqLaserPort);
+    private static DigitalInput acqLaser = new DigitalInput(AcquisitionConstants.acqLaserPort);
 
 Note that when we declare the variable
 ## Practice Project
