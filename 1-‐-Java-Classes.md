@@ -1,6 +1,7 @@
 #  What is a Java Class
-Java is an object-oriented programming language. This means that java relies on classes that act as blueprints for objects. 
+Java is an object-oriented programming language. This means that java relies on classes that act as blueprints for objects. Java classes can contain both attributes and actions, just like how a ball has attributes (such as color and size), and actions (such as rolling). 
 
+We uses classes in java to create objects that 
 ## how to make a class
    - Create a file called Example.java
    - In that file type the following code
@@ -37,10 +38,10 @@ This class also contains a variable. We will talk more about variables in the va
 ## Classes also contain constructors. 
 
      public class Rock{
-        private Double mass;
+        private double mass = 10;
         
-        public Rock(Double mass){
-           this.mass = mass;
+        public Rock() {
+            System.out.println("The mass of the rock is " + mass);
         }
      }
 
