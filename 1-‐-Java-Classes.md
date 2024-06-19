@@ -17,6 +17,8 @@ The important parts of the above java class:
 
 Now you go to VS Code and make your own class of a different name than example.
 
+
+
 ## Java classes for FRC are often used to create **subsystems**.
 
 Subsystems are different mechanisms or parts of the robot. 
