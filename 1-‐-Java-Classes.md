@@ -1,8 +1,7 @@
-# A Java class is a blueprint to create an object
+#  What is a Java Class
+Java is an object-oriented programming language. This means that java relies on classes that act as blueprints for objects. 
 
-Java classes have both **properties** (variables) and **actions** (methods).
-
-[how to make a class]
+## how to make a class
    - Create a file called Example.java
    - In that file type the following code
 
@@ -10,12 +9,41 @@ Java classes have both **properties** (variables) and **actions** (methods).
     }
 
 The important parts of the above java class:
-  - Name your class followed by .java (.java is what java looks for to make your class)
+  - Name your file followed by .java (.java is what java compiler looks for to make your class)
   - add the keyword class to the start so java knows that you are making a class
   - follow it with the same name as your file
   - add curly braces to outline the class
 
 Now you go to VS Code and make your own class of a different name than example.
+
+## more complex java class
+
+However most Java classes have both **properties** (variables) and **actions** (methods).
+
+    public class Main {
+        public static String name = "Gavin";
+
+        public static void main(String[] args) {
+            System.out.println("Hello" + name);
+        }
+    }
+
+The `public` keyword means that this class is able to be referenced by any other class. 
+
+This class contains a **main method**. A main method is the code that actually gets run. There are other types of methods but we will cover them in a different section.
+
+This class also contains a variable. We will talk more about variables in the variables chapter. But for now all you need to know is that they are properties that a class can have. 
+
+## Classes also contain constructors. 
+
+     public class Rock{
+        private Double mass;
+        
+        public Rock(Double mass){
+           this.mass = mass;
+        }
+     }
+
 
 ## Java classes for FRC are often used to create **subsystems**.
 
