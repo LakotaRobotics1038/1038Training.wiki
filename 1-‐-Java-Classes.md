@@ -76,6 +76,6 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
 
 
 
-## Practice Project, classroom construction
+## Practice Project, Classroom Construction
 
 Now open the code editor and design a simple class called `Classroom` that has a constructor.
