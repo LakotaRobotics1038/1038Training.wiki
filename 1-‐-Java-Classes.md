@@ -66,8 +66,8 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
 
     public class Acquisition {
 
-       private static Motor intakeMotor = new Motor();
-       private static Sensor acquisitionLaser = new Sensor();
+       private final Motor intakeMotor = new Motor();
+       private final Sensor acquisitionLaser = new Sensor();
 
        public void acquire() {
             intakeMotor.set(speed);
@@ -76,6 +76,8 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
 
 
 
-## Practice Project, Classroom Construction
+## Practice Project, Pokemon Construction
 
-Now open the code editor and design a simple class called `Classroom` that has a constructor.
+1. Now open the code editor and design a simple class called `Pokemon` that has a constructor.
+2. Next let's make a `String` variable called `pokemonType`, make the variable equal to your favorite subject. Remember to put quotations around it to make it a string. Like this `String subject = "Ghost";`
+3. In the constructor, we're going to call the method `System.out.println();` and fill the parentheses with the String variable `pokemonType`.
