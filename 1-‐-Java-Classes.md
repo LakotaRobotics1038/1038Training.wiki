@@ -2,7 +2,7 @@
 Java is an object-oriented programming language. This means that java relies on classes that act as blueprints for objects. Java classes can contain both attributes and actions, just like how a ball has attributes (such as color and size), and actions (such as rolling). 
 
 We uses classes in java to create objects that 
-## how to make a class
+## How to make a class
    - Create a file called Example.java
    - In that file type the following code
 
@@ -17,7 +17,7 @@ The important parts of the above java class:
 
 Now you go to VS Code and make your own class of a different name than example.
 
-## more complex java class
+## More complex java class
 
 However most Java classes have both **properties** (variables) and **actions** (methods).
 
@@ -29,22 +29,32 @@ However most Java classes have both **properties** (variables) and **actions** (
         }
     }
 
-The `public` keyword means that this class is able to be referenced by any other class. 
+The `public` keyword means that this class is able to be referenced by any other class. In the example before, we did not give that class a `public` keyword, this means it is `default` meaning it can be accessed by classes in it's folder.
 
-This class contains a **main method**. A main method is the code that actually gets run. There are other types of methods but we will cover them in a different section.
+This class contains a **main method**. A main method is how you start an application. There are other types of methods but we will cover them in a different section.
 
 This class also contains a variable. We will talk more about variables in the variables chapter. But for now all you need to know is that they are properties that a class can have. 
 
 ## Classes also contain constructors. 
 
      public class Rock{
-        private double mass = 10;
+        private double mass;
         
         public Rock() {
-            System.out.println("The mass of the rock is " + mass);
+            mass = 10;
         }
      }
 
+Constructors are special kinds of methods that when called make an instance of the class they're in, this is called instantiating. In the case, of the class `Rock`, we assign the variable `mass` when we call `new Rock()`.
+ 
+     public class Inventory{
+        private Rock rock = new Rock();
+        public Inventory(){
+
+        }
+     }
+
+In the class `Inventory`, we declare and assign a `Rock` object inside the Inventory, in which we call `new Rock()` the constructor of the Rock class. This makes a new object and assigns it to the variable `rock`.
 
 ## Java classes for FRC are often used to create **subsystems**.
 
@@ -66,4 +76,6 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
 
 
 
-## Practice Project
+## Practice Project, classroom construction
+
+Now open the code editor and design a simple class that has a constructor. 
