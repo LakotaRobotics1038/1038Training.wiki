@@ -2,7 +2,7 @@
 Java is an object-oriented programming language. This means that java relies on classes that act as blueprints for objects. Java classes can contain both attributes and actions, just like how a ball has attributes (such as color and size), and actions (such as rolling). 
 
 We uses classes in java to instantiate objects which act as complex attributes for 
-## How to make a class
+## How to make the simplest class
    - Create a file called Example.java
    - In that file type the following code
 
@@ -17,7 +17,7 @@ The important parts of the above java class:
 
 Now you go to VS Code and make your own class of a different name than example.
 
-## More complex java class
+## More complex Java Classes
 
 However most Java classes have both **properties** (variables) and **actions** (methods).
 
