@@ -4,7 +4,7 @@ Java is an object-oriented programming language. This means that java relies on 
 We use classes in java to instantiate objects.
 ## How to make the simplest class
 
-The important parts of the above java class:
+The important parts of the simple Java class:
   - Name your file followed by .java (.java is what java compiler looks for to make your class)
   - add the keyword class to the start so java knows that you are making a class
   - follow it with the same name as your file
