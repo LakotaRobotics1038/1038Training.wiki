@@ -26,7 +26,7 @@ You should try to follow the examples we provide in a practice file using VS cod
 
 ## More complex Java Classes
 
-The `public` keyword means that this class is able to be referenced by any other class. In the example below, we did not give that class a `public` keyword, this means it is `default` meaning it can be accessed by classes in it's folder.
+The `public` keyword means that this class is able to be referenced by any other class. In the example before, we did not give that class a `public` keyword, this means it is `default` meaning it can be accessed by classes in it's folder.
 
 Ball.java is technically a perfectly fine Java class. However most Java classes also have both **properties** (variables) and **actions** (methods).
 
