@@ -42,7 +42,7 @@ There will also be times when you don't want a variable to be modified. You can 
 
 ### Example of declaration:
 ```java
-    private int castingLevel;
+private int castingLevel;
 ```
 This is your average integer, it seems to hold a castingLevel.  
 ## Assigning a Variable a value
