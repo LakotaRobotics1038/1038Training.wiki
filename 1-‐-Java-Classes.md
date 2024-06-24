@@ -27,15 +27,8 @@ However most Java classes have both **properties** (variables) and **actions** (
 
 The `public` keyword means that this class is able to be referenced by any other class. In the example before, we did not give that class a `public` keyword, this means it is `default` meaning it can be accessed by classes in it's folder.
 
-This class contains a **main method**. A main method is how you start an application. There are other types of methods but we will cover them in a different section. **Main method**'s have specific required keywords, a main method is written as `public static void main(String[] args);` 
- * public
- * class
- * class name(Main)
- * static
- * void
- * main method
- * parameters(String[] args)
- * arrays
+This class contains a **main method**. A main method is how you start an application. There are other types of methods but we will cover them in a different section. **Main method**'s have specific required keywords, a main method is written as `public static void main(String[] args);`.
+
 ```java
     public class Main {
 
