@@ -66,9 +66,9 @@ The subject is first evaluated, then it will go through the cases and see if the
 it will do the code that follows the case. Default is what happens when no case works it is optional
 ```java
 switch(subject)
-    case 1stTry:
+    case firstTry:
         result1;
-    case 2ndTry:
+    case secondTry:
         result2;
     default:
         result3;
