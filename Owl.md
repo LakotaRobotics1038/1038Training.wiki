@@ -1,1 +1,0 @@
-![](https://lakotarobotics-my.sharepoint.com/:i:/g/personal/lambgm_1038_org/EUAKd1BHN0NAvBb5_mvan0ABKH5tM-LPiJbqQEJYXhc2og?e=oaUiQd)
