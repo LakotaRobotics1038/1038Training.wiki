@@ -34,9 +34,10 @@ This class contains a **main method**. A main method is how you start an applica
 
 ```java
     public class Main {
+        public int x = 0; // the variable
 
         public static void main(String[] args) {
-           
+           // the (main) method
         }
     }
 ```
