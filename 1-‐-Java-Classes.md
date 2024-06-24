@@ -5,19 +5,22 @@ We use classes in java to instantiate objects.
 ## How to make the simplest class
 
 The important parts of the simple Java class:
-  - Name your file followed by .java (.java is what java compiler looks for to make your class)
+   - Create a file called [name].java
+  - .java is what java compiler looks for to make your class
   - add the keyword class to the start so java knows that you are making a class
   - follow it with the same name as your file
   - add curly braces to outline the class
 
-   - Create a file called Ball.java
-   - In that file type the following code
+For example:
+
 
 ```java
     class Ball { 
     
     }
 ```
+
+Everything else in a class goes inside the curly brackets.
 
 You should try to follow the examples we provide in a practice file using VS code.
 
