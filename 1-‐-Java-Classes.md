@@ -20,7 +20,7 @@ For example:
     }
 ```
 
-Everything else in a class goes inside the curly brackets.
+Everything else in a class goes inside the curly braces.
 
 You should try to follow the examples we provide in a practice file using VS code.
 
