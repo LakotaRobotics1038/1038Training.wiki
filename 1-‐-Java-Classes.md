@@ -57,7 +57,7 @@ To instantiate a class, we use the constructor to create an object that includes
         }
      }
 ```
-In the class `Inventory`, we declare and assign a `Ball` object inside the Inventory, in which we call `new Ball()` the constructor of the Rock class. This makes a new rock object and assigns it to the variable `ball`. This new object has all the attributes of a ball (i.e. color, size) and all the properties (i.e. rolling, whatever else balls do).
+In the class `Inventory`, we declare and assign a `Ball` object inside the Inventory, in which we call `new Ball()` the constructor of the Ball class. This makes a new Ball object and assigns it to the variable `ball`. This new object has all the attributes of a ball (i.e. color, size) and all the properties (i.e. rolling, whatever else balls do).
 
 
 
