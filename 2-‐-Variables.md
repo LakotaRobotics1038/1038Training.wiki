@@ -41,9 +41,9 @@ There will be times when you want to access a variable without having to instant
 There will also be times when you don't want a variable to be modified. You can ensure the variable stays const by adding the 'final' keyword to the declaration of the variable this makes it so the value it stores can't be changed by any means.
 
 ### Example of declaration:
-
+```java
     private int castingLevel;
-
+```
 This is your average integer, it seems to hold a castingLevel.  
 ## Assigning a Variable a value
 ```java
