@@ -40,27 +40,55 @@ This class contains a **main method**. A main method is how you start an applica
 This class also contains a variable. We will talk more about variables in the variables chapter. But for now all you need to know is that they are properties that a class can have. 
 
 ## Classes also contain constructors. 
-Constructors are special kinds of methods that when called make an instance of the class they're in, this is called instantiating. In the case, of the class `Rock`, we assign the variable `mass` when we call `new Rock()`.
-```java
-     public class Rock{
-        private double mass;
-        
-        public Rock() {
-            mass = 10;
-        }
-     }
-```
+Constructors make an instance of the class they're in. This is called instantiating.
+
+To instantiate a class, we use the constructor to create an object that includes the properties and methods of the class. 
 
 
 ```java
      public class Inventory{
-        private Rock rock = new Rock();
+        private Ball ball = new Ball();
         public Inventory(){
 
         }
      }
 ```
-In the class `Inventory`, we declare and assign a `Rock` object inside the Inventory, in which we call `new Rock()` the constructor of the Rock class. This makes a new object and assigns it to the variable `rock`.
+In the class `Inventory`, we declare and assign a `Ball` object inside the Inventory, in which we call `new Ball()` the constructor of the Rock class. This makes a new rock object and assigns it to the variable `ball`. This new object has all the attributes of a ball (i.e. color, size) and all the properties (i.e. rolling, whatever else balls do).
+
+
+
+Constructors can also take parameters, which are used to initialize attributes.
+
+In the case, of the class `Ball`, we assign the variable `color` inside the constructor, and then it is a parameter when we call `new Ball()`. To access the attributes of our 'ball' object, we use the '.' operator.
+
+
+```java
+     public class Ball {
+        private String color;
+        
+        public Ball (String theColor) {
+            color = theColor;
+        }
+     }
+```
+```java
+     public class Inventory{
+        private Ball ball = new Ball('red');
+
+        public Inventory(){
+            // the inventory constructor. it is empty
+        }
+
+        public static void main(String[] args) {
+            System.out.println(ball.color); // this code prints the String 'red'
+        }
+     }
+
+```
+
+
+
+
 
 ## Java classes for FRC are often used to create **subsystems**.
 
