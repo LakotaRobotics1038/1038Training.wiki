@@ -46,20 +46,19 @@ There will also be times when you don't want a variable to be modified. You can 
 
 This is your average integer, it seems to hold a castingLevel.  
 ## Assigning a Variable a value
-
-    private int x = 0;
-    x = x + 1;
-
+```java
+private int x = 0;
+x = x + 1;
+```
 A mathematical nightmare. While, in mathematical terms, `x = x + 1` makes literally zero sense in java, and programming in general, the `=` assign doesn't mean equals it means assign. This means `x` will now equal whatever `x` is plus 1. The process of adding 1 to a variable and reassigning that variable the answer is called iteration and it is used plenty of times in loops.
 
 
 ## FRC Usage of Variables
 When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Crescendo robot's scoring variables
-
-
-    private final CANSparkFlex scoringMotor = new CANSparkFlex(ScoringConstants.scoringMotorPort, MotorType.kBrushless);
-    private final RelativeEncoder scoringEncoder = scoringMotor.getEncoder();
-    private double feedAmpSpeed = ScoringConstants.feedAmpSpeed;
-
+```java
+private final CANSparkFlex scoringMotor = new CANSparkFlex(ScoringConstants.scoringMotorPort, MotorType.kBrushless);
+private final RelativeEncoder scoringEncoder = scoringMotor.getEncoder();
+private double feedAmpSpeed = ScoringConstants.feedAmpSpeed;
+```
 Note that when we declare each one as private to ensure that no other class can access this subsystem's attributes. We also declare the motor and encoders as class variables since the 8 base variable types are nowhere near complex enough to actually use.
 ## Practice Project
