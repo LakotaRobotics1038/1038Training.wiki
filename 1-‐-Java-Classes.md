@@ -26,9 +26,9 @@ You should try to follow the examples we provide in a practice file using VS cod
 
 ## More complex Java Classes
 
-However most Java classes have both **properties** (variables) and **actions** (methods).
-
 The `public` keyword means that this class is able to be referenced by any other class. In the example before, we did not give that class a `public` keyword, this means it is `default` meaning it can be accessed by classes in it's folder.
+
+Ball.java is technically a perfectly fine Java class. However most Java classes also have both **properties** (variables) and **actions** (methods).
 
 This class contains a **main method**. A main method is how you start an application. There are other types of methods but we will cover them in a different section. **Main method**'s have specific required keywords, a main method is written as `public static void main(String[] args);`.
 
