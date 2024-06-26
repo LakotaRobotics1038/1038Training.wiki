@@ -46,12 +46,12 @@ private int castingLevel;
 ```
 This is your average integer, it seems to hold a castingLevel.  
 ## Assigning a Variable a value
+
+A mathematical nightmare. While, in mathematical terms, `x = x + 1` makes literally zero sense, in programming the `=` doesn't mean equals it means assign. This means `x` is assigned the value of whatever `x` is plus 1. The process of adding 1 to a variable and reassigning that variable the answer is called incrementing and it is used plenty of times in loops.
 ```java
 private int x = 0;
 x = x + 1;
 ```
-A mathematical nightmare. While, in mathematical terms, `x = x + 1` makes literally zero sense in java, and programming in general, the `=` assign doesn't mean equals it means assign. This means `x` will now equal whatever `x` is plus 1. The process of adding 1 to a variable and reassigning that variable the answer is called iteration and it is used plenty of times in loops.
-
 
 ## FRC Usage of Variables
 When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Crescendo robot's scoring variables
