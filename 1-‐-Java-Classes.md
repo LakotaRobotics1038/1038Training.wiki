@@ -51,7 +51,7 @@ To instantiate a class, we use the constructor to create an object that includes
 
 ```java
      public class Inventory{
-        private Ball ball = new Ball();
+        private Ball rubberBall = new Ball();
         public Inventory(){
 
         }
