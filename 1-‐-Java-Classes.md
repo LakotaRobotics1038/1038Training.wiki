@@ -117,5 +117,5 @@ For example, **the Acquisition subsystem** consists of all the parts of the robo
 ## Practice Project, Pokemon Construction
 
 1. Now open the code editor and design a simple class called `Pokemon` that has a constructor.
-2. Next let's make a `String` variable called `pokemonType`, make the variable equal to your favorite subject. Remember to put quotations around it to make it a string. Like this `String subject = "Ghost";`
+2. Next let's make a `String` variable called `pokemonType`, make the variable equal to your favorite subject. Remember to put quotations around it to make it a string. Like this `String subject = "Fire";`
 3. In the constructor, we're going to call the method `System.out.println();` and fill the parentheses with the String variable `pokemonType`.
