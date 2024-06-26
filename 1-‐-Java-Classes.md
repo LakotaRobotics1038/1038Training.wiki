@@ -89,7 +89,7 @@ In the case, of the class `Ball`, we assign the variable `color` inside the cons
      }
 
 ```
-
+## Manipulating and Instantiating objects.
 
 
 
