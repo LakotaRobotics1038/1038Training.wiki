@@ -70,14 +70,14 @@ In the case, of the class `Ball`, we assign the variable `color` inside the cons
      public class Ball {
         private String color;
         
-        public Ball (String theColor) {
-            color = theColor;
+        public Ball () {
+            this.color = color;
         }
      }
 ```
 ```java
      public class Inventory{
-        private Ball ball = new Ball('red');
+        private Ball ball = new Ball();
 
         public Inventory(){
             // the inventory constructor. it is empty
@@ -89,9 +89,26 @@ In the case, of the class `Ball`, we assign the variable `color` inside the cons
      }
 
 ```
-## Manipulating and Instantiating objects.
+## Creating Objects
 
+When you create an object, you are creating an instance of the class. As a result, you can access its methods and variables. When creating objects, there are four components: the declaration, the name, the instantiation, and the initialization. 
+* Declaration - The object type you are associating the variable with; this is typically the class name
+* Name - The variable name of the object
+* Instantiation - Creation of the object with the keyword `new`
+* Initialization - The call to the constructor to initialize the new object (if the constructor has parameters, put it in the call)
 
+### Example
+
+```java
+//Creating an object of type 'Ball' (the Ball class)
+Ball ball = new Ball();
+```
+
+Going through each of the components:
+* Declaration - Creating an object of the class Ball
+* Name - The variable name is "ball"
+* Instantiation- Initiating the object with the `new` keyword
+* Initialization - Calling the constructor with the last part of the example (Ball())
 
 
 ## Java classes for FRC are often used to create **subsystems**.
