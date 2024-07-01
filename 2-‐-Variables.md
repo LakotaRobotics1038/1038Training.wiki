@@ -55,6 +55,7 @@ x = x + 1;
 ```
 ## Stroing objects in variables
 
+## Constant Variables
 
 ## FRC Usage of Variables
 When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Crescendo robot's scoring variables
