@@ -15,6 +15,7 @@ The data stored in a variable comes in 8 different types
    6. Byte `byte` - Holds a 8 digits of binary, 128 to -127
    7. Character `char`- Holds a single character, 'A' 
    8. Boolean `boolean`- Holds a true or a false
+
 In addition, variables can also contain **objects** like the ones we make using classes. We can create an **instance variable** of the Acquisition class from earlier.
 When declaring a variable setting the variable types decides what can be stored in that variable. You can store an 96 in an **int** variable but you can't put 96 in a **boolean**
 
