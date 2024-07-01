@@ -58,15 +58,39 @@ x++; // super shortened version
 ```
 
 ## Stroing objects in variables
+When you create an object, you are creating an instance of the class. As a result, you can access its methods and variables. When creating objects, there are four components: the declaration, the name, the instantiation, and the initialization. 
+* Declaration - The object type you are associating the variable with; this is typically the class name
+* Name - The variable name of the object
+* Instantiation - Creation of the object with the keyword `new`
+* Initialization - The call to the constructor to initialize the new object (if the constructor has parameters, put it in the call)
+
+To access the variables and methods of an object, we use the operator `.` 
+
+### Example
+
+```java
+//Creating an object of type 'Ball' (the Ball class)
+Ball ball = new Ball(); // if the constructor for an object passes in parameters, they would be passed in between these parentheses. 
+
+int color = ball.color; // ball.color accesses the color attribute that is stored in the ball object. 
+```
+
 
 ## Constant Variables
+We often group together similarly referenced variables in constant files. 
+
+
 
 ## FRC Usage of Variables
-When writing robot code we often store instances of parts on the robot in subsystems, portions of the robot involved in an entire action. Think like a hand where each ligament, nerve, joint, and muscle involved in moving your right hand are represented in code as a subsystem. A good example would be Vio-linda our 2024 Crescendo robot's scoring variables
+The subsystems that were mentioned in the Java Classes chapter often contained variable objects such as `motors`, `sensors`, and `ports` (which are usually constants). This is an example of variables that might be in an Acquisition subsystemn (changed for simplicity). 
 ```java
-private final CANSparkFlex scoringMotor = new CANSparkFlex(ScoringConstants.scoringMotorPort, MotorType.kBrushless);
-private final RelativeEncoder scoringEncoder = scoringMotor.getEncoder();
-private double feedAmpSpeed = ScoringConstants.feedAmpSpeed;
+    private static Motor intakeMotor = new Motor(AcquisitionConstants.intakeMotorPort);
+    private static Sensor acqLaser = new Sensor(AcquisitionConstants.acqLaserPort);
+    private static int motorSpeed = AcquisitionConstants.motorSpeed;
+
 ```
-Note that when we declare each one as private to ensure that no other class can access this subsystem's attributes. We also declare the motor and encoders as class variables since the 8 base variable types are nowhere near complex enough to actually use.
+Note that when we declare each one as private to ensure that no other class can access this subsystem's attributes. We also declare the motor and encoders as class variables (Motor and Sensor for simplicity, although in the actual robot code they are different) since the 8 base variable types are nowhere near complex enough to actually use. These class variables pass in parameters, which are stored in the constants file and accessed using the `.` as mentioned above. 
+
+
+
 ## Practice Project
