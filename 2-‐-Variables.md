@@ -104,4 +104,4 @@ The subsystems that were mentioned in the Java Classes chapter often contained v
 Note that when we declare each one as private to ensure that no other class can access this subsystem's attributes. We also declare the motor and encoders as class variables (Motor and Sensor for simplicity, although in the actual robot code they are different) since the 8 base variable types are nowhere near complex enough to actually use. These class variables pass in parameters, which are stored in the constants file and accessed using the `.` as mentioned above. 
 
 ## Practice Project
-1. Now that we have a 
+1. 
