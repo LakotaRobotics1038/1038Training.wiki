@@ -58,8 +58,19 @@ x++; // super shortened version
 ```
 
 ## Constant Variables
-Constants are variables that never change, we use these for values we want to stay the same such as motor ports, you really don't want those to change. We make variables constant using the `final` keyword. We also often store our constant variables with other variables that pertain to the same subsystem, we store these constant variables in constant files, because of the fact we reference those variables from other . 
+Constants are variables that never change, we use these for values we want to stay the same such as motor ports, you really don't want those to change. We make variables constant using the `final` keyword. We also often store our constant variables with other variables that pertain to the same subsystem, we store these constant variables in constant files. 
 
+### Static
+The `static` keyword is used in java to make variables able to be referenced without the class they are stored in to be instantiated.
+
+```java
+   public static class AlphabetOrder {
+     public static int a = 1;
+     public static int b = 2;
+     public static int c = 3;
+     public static int d = 4;
+   }
+```
 
 ## Storing objects in variables
 When you create an object, you are creating an instance of the class. As a result, you can access its methods and variables. When creating objects, there are four components: the declaration, the name, the instantiation, and the initialization. 
@@ -70,6 +81,9 @@ When you create an object, you are creating an instance of the class. As a resul
 
 To access the variables and methods of an object, we use the operator `.` 
 
+### String Objects
+Strings are a class in the java library, these classes store strings of characters.
+
 ### Example
 
 ```java
@@ -79,9 +93,8 @@ Ball ball = new Ball(); // if the constructor for an object passes in parameters
 int color = ball.color; // ball.color accesses the color attribute that is stored in the ball object. 
 ```
 
-
 ## FRC Usage of Variables
-The subsystems that were mentioned in the Java Classes chapter often contained variable objects such as `motors`, `sensors`, and `ports` (which are usually constants). This is an example of variables that might be in an Acquisition subsystemn (changed for simplicity). 
+The subsystems that were mentioned in the Java Classes chapter often contained variable objects such as `motors`, `sensors`, and `ports` (which are usually constants). This is an example of variables that might be in an Acquisition subsystem (changed for simplicity). 
 ```java
     private static Motor intakeMotor = new Motor(AcquisitionConstants.intakeMotorPort);
     private static Sensor acqLaser = new Sensor(AcquisitionConstants.acqLaserPort);
@@ -90,6 +103,5 @@ The subsystems that were mentioned in the Java Classes chapter often contained v
 ```
 Note that when we declare each one as private to ensure that no other class can access this subsystem's attributes. We also declare the motor and encoders as class variables (Motor and Sensor for simplicity, although in the actual robot code they are different) since the 8 base variable types are nowhere near complex enough to actually use. These class variables pass in parameters, which are stored in the constants file and accessed using the `.` as mentioned above. 
 
-
-
 ## Practice Project
+1. Now that we have a 
