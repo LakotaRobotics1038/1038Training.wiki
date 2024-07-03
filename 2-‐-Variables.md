@@ -28,7 +28,7 @@ When declaring a variable it is important to identify what can access it. Variab
    3. `Public` - Any file can access it.
    4. `Default` - Only classes in this package can access it. If you leave the accessor blank this is the default
 
-Using these keywords in java is called encapsulation. This is the process where you hide a variable, method or object from other classes to keep code clean and avoid random code from being called when it shouldn't.
+Using the `private` keywords in java is called encapsulation. This is the java concept where you hide a variable, method or object from other classes to keep code clean and avoid code from being called when it shouldn't.
 
 ### Naming
 As long as you don't use special characters (excluding underscore) the code should always compile, of course there is an agreed upon way of writing variables so it is easy for everyone to understand others code.
@@ -104,4 +104,6 @@ The subsystems that were mentioned in the Java Classes chapter often contained v
 Note that when we declare each one as private to ensure that no other class can access this subsystem's attributes. We also declare the motor and encoders as class variables (Motor and Sensor for simplicity, although in the actual robot code they are different) since the 8 base variable types are nowhere near complex enough to actually use. These class variables pass in parameters, which are stored in the constants file and accessed using the `.` as mentioned above. 
 
 ## Practice Project
-1. 
+1. Now that we have made our pokemon class let's make a quick change and make the `pokemonType` final.
+2. Next declare our pokemon stats, pokemon have speed(`spd`), attack power(`atk`), special attack(`spAtk`), defense(`def`), special defense(`spDef`), and hitpoints(`hp`) 
+3. Finally lets assign those values in the constructor.
