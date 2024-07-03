@@ -4,7 +4,7 @@ We can store data like numbers and single characters inside a variable, we can a
 ## Declaring a variable
 When declaring a variable the very first thing that you write is the accessor type. There are 4 types of Accessor types, these apply to variables, methods and even classes:
 
-### Type
+### Data Types
 
 The data stored in a variable comes in 8 different types
    1. Integers `int` - Holds a non-decimal number of a value between -2147483648 and 2147483647
@@ -16,10 +16,30 @@ The data stored in a variable comes in 8 different types
    7. Character `char`- Holds a single character, 'A' 
    8. Boolean `boolean`- Holds a true or a false value.
 
-Note: Strings are not one of the 8 primitive types. They are technically arrays of chars.
+Note: Strings are not one of the 8 primitive types. They are technically arrays of chars. 
 
 In addition, variables can also contain **objects** like the ones we make using classes. We can create an **instance variable** of the Acquisition class from earlier.
 When declaring a variable setting the variable types decides what can be stored in that variable. You can store an 96 in an `int` variable but you can't put 96 in a `boolean`. You can put 99.03 in a `double` but not in an `int`.
+
+#### Enums
+
+An enum is a special collection of data. You can create an enum (a brand new data type), for example `Flavor`, that contains different pieces of data; for example 'STRAWBERRY', 'VANILLA', or 'SUPER_THICK_GOOEY_SALTED_CARAMEL_CHUNK_SWIRL'. These pieces of data are constants that can be used in different variables. 
+
+```java
+
+enum Flavor {
+     STRAWBERRY,
+     VANILLA,
+     SUPER_THICK_GOOEY_SALTED_CARAMEL_CHUNK_SWIRL;
+}
+
+
+Flavor myFlavor = Flavor.VANILLA;
+```
+
+This new variable, myFlavor, now has a type of Flavor and a value of VANILLA. These enum values also correspond to numbers.
+
+Enums are often used in robot code when there are set stages or modes that do not need to change; for example, the three positions that the scoring elevator can be in. Because they are sets of constants, they can be applied easily. 
 
 ### Access
 When declaring a variable it is important to identify what can access it. Variables are only accessible in the regions in which they are created; this concept is called scope. You can change the size of the accessible range with accessor keywords. There are 4 accessor types:
@@ -65,10 +85,10 @@ The `static` keyword is used in java to make variables able to be referenced wit
 
 ```java
    public static class AlphabetOrder {
-     public static int a = 1;
-     public static int b = 2;
-     public static int c = 3;
-     public static int d = 4;
+     public final static int firstLetter = 1;
+     public final static int secondLetter = 2;
+     public final static int thirdLetter = 3;
+     public final static int fourthLetter = 4;
    }
 ```
 
@@ -106,4 +126,8 @@ Note that when we declare each one as private to ensure that no other class can 
 ## Practice Project
 1. Now that we have made our pokemon class let's make a quick change and make the `pokemonType` final.
 2. Next declare our pokemon stats, pokemon have speed(`spd`), attack power(`atk`), special attack(`spAtk`), defense(`def`), special defense(`spDef`), and hitpoints(`hp`) 
-3. Finally lets assign those values in the constructor, Pokemon stats go from 10-300.
+3. They also have levels, from 1-100.
+4. Give your Pokemon a nickname of type `String`.
+5. Optionally, create an enum to make your Pokemon `Male`, `Female`, or `Neither`.
+6. Finally lets assign those values in the constructor. Pokemon stats go from 10-300.
+7. Practice manipulating these values. What happens if the Pokemon levels up? What if it's stats increase?
