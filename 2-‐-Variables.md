@@ -106,4 +106,4 @@ Note that when we declare each one as private to ensure that no other class can 
 ## Practice Project
 1. Now that we have made our pokemon class let's make a quick change and make the `pokemonType` final.
 2. Next declare our pokemon stats, pokemon have speed(`spd`), attack power(`atk`), special attack(`spAtk`), defense(`def`), special defense(`spDef`), and hitpoints(`hp`) 
-3. Finally lets assign those values in the constructor.
+3. Finally lets assign those values in the constructor, Pokemon stats go from 10-300.
