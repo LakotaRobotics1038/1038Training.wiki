@@ -57,7 +57,11 @@ x += 1; // shortened version
 x++; // super shortened version
 ```
 
-## Stroing objects in variables
+## Constant Variables
+Constants are variables that never change, we use these for values we want to stay the same such as motor ports, you really don't want those to change. We make variables constant using the `final` keyword. We also often store our constant variables with other variables that pertain to the same subsystem, we store these constant variables in constant files, because of the fact we reference those variables from other . 
+
+
+## Storing objects in variables
 When you create an object, you are creating an instance of the class. As a result, you can access its methods and variables. When creating objects, there are four components: the declaration, the name, the instantiation, and the initialization. 
 * Declaration - The object type you are associating the variable with; this is typically the class name
 * Name - The variable name of the object
@@ -74,11 +78,6 @@ Ball ball = new Ball(); // if the constructor for an object passes in parameters
 
 int color = ball.color; // ball.color accesses the color attribute that is stored in the ball object. 
 ```
-
-
-## Constant Variables
-We often group together similarly referenced variables in constant files. 
-
 
 
 ## FRC Usage of Variables
