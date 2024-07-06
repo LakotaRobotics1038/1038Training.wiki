@@ -23,21 +23,21 @@ When declaring a variable setting the variable types decides what can be stored 
 
 #### Enums
 
-An enum is a special collection of data. You can create an enum (a brand new data type), for example `Flavor`, that contains different pieces of data; for example 'STRAWBERRY', 'VANILLA', or 'SUPER_THICK_GOOEY_SALTED_CARAMEL_CHUNK_SWIRL'. These pieces of data are constants that can be used in different variables. 
+An enum is a special collection of data. You can create an enum (a brand new data type), for example `StarterTypes`, that contains different pieces of data; for example 'FIRE', 'WATER', or 'GRASS'. These pieces of data are constants that can be used in different variables. 
 
 ```java
 
-enum Flavor {
-     STRAWBERRY,
-     VANILLA,
-     SUPER_THICK_GOOEY_SALTED_CARAMEL_CHUNK_SWIRL;
+enum StarterType{
+     FIRE,
+     WATER,
+     GRASS;
 }
 
 
-Flavor myFlavor = Flavor.VANILLA;
+StarterType pokemonType = StarterType.GRASS;
 ```
 
-This new variable, myFlavor, now has a type of Flavor and a value of VANILLA. These enum values also correspond to numbers.
+This new variable, `pokemonType`, now has a starter type, the Grass type. These enum values also correspond to numbers.
 
 Enums are often used in robot code when there are set stages or modes that do not need to change; for example, the three positions that the scoring elevator can be in. Because they are sets of constants, they can be applied easily. 
 
@@ -76,6 +76,10 @@ x = x + 1;
 x += 1; // shortened version
 x++; // super shortened version
 ```
+There are different operators to manipulate numerical variables:
+ * `-` and `+` shouldn't need introductions
+ * `*` and `/` are multiplication and division respectfully.
+ * `%` modulus gives the remainder of a division statement.
 
 ## Constant Variables
 Constants are variables that never change, we use these for values we want to stay the same such as motor ports, you really don't want those to change. We make variables constant using the `final` keyword. We also often store our constant variables with other variables that pertain to the same subsystem, we store these constant variables in constant files. 
@@ -85,10 +89,10 @@ The `static` keyword is used in java to make variables able to be referenced wit
 
 ```java
    public static class AlphabetOrder {
-     public final static int firstLetter = 1;
-     public final static int secondLetter = 2;
-     public final static int thirdLetter = 3;
-     public final static int fourthLetter = 4;
+     public final static char firstLetter = 'a';
+     public final static char secondLetter = 'b';
+     public final static char thirdLetter = 'c';
+     public final static char fourthLetter = 'd';
    }
 ```
 
@@ -99,18 +103,23 @@ When you create an object, you are creating an instance of the class. As a resul
 * Instantiation - Creation of the object with the keyword `new`
 * Initialization - The call to the constructor to initialize the new object (if the constructor has parameters, put it in the call)
 
-To access the variables and methods of an object, we use the operator `.` 
-
-### String Objects
-Strings are a class in the java library, these classes store strings of characters.
-
-### Example
+## Storing objects in variables
+When you call a class' constructor to create a new object that is called instantiating, we instantiate objects to hold complicated pieces of data that couldn't be stored in a primitive type. Similar to the 8 primitive types we can also store objects inside variables, you do this by putting the class' name as the variable type when declaring and when assigning a value you add the `new` keyword and call that class' constructor to instantiate it.
 
 ```java
-//Creating an object of type 'Ball' (the Ball class)
-Ball ball = new Ball(); // if the constructor for an object passes in parameters, they would be passed in between these parentheses. 
+   Pokemon bulbasaur = new Pokemon();
+```
+To access the variables and methods of an object, we use the operator `.`
 
-int color = ball.color; // ball.color accesses the color attribute that is stored in the ball object. 
+
+
+### Assigning values in the constructor
+It's a common programming practice to declare variables but only assign them values once you have called the constructor. This is done using the `this` keyword, which is used when you want an object to refer to its own instance.
+
+### String Objects
+Strings are a class in the java library, these classes store strings of characters like `"bulbasaur"`. Since Strings are stored in the java library they come with a number of functions we won't use in robot programming. Rather than using the new keyword to instantiate class you can put the characters between two `"` to make the set of characters a string object.
+```java
+   String voiceline = "Bulbasaur";
 ```
 
 ## FRC Usage of Variables
