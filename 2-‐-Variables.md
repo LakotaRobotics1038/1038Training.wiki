@@ -97,13 +97,6 @@ The `static` keyword is used in java to make variables able to be referenced wit
 ```
 
 ## Storing objects in variables
-When you create an object, you are creating an instance of the class. As a result, you can access its methods and variables. When creating objects, there are four components: the declaration, the name, the instantiation, and the initialization. 
-* Declaration - The object type you are associating the variable with; this is typically the class name
-* Name - The variable name of the object
-* Instantiation - Creation of the object with the keyword `new`
-* Initialization - The call to the constructor to initialize the new object (if the constructor has parameters, put it in the call)
-
-## Storing objects in variables
 When you call a class' constructor to create a new object that is called instantiating, we instantiate objects to hold complicated pieces of data that couldn't be stored in a primitive type. Similar to the 8 primitive types we can also store objects inside variables, you do this by putting the class' name as the variable type when declaring and when assigning a value you add the `new` keyword and call that class' constructor to instantiate it.
 
 ```java
