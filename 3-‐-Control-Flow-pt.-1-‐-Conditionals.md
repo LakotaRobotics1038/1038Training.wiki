@@ -1,19 +1,14 @@
-## Main Lesson
+# Control Flow
 
-Control flow is a coding principle that allows for different results depending on certain conditions; some blocks of code may or may not be run if the proper conditions for them are not met. 
+Control flow is a programming principle that allows for different results depending on the state of an expression; some blocks of code may or may not be run if the proper conditions for them are not met. 
 
-Conditionals are used to enact control flow.
+## Conditionals
+Conditionals are used to enact control flow. Conditionals take boolean expressions to decide what code blocks are run, 
 
-### if statements
-An if/then statement are types of conditionals 
-```java
-if(boolean) {
-    result;
-}
-```
-A **boolean** is essentially a true or false statements. Conditionals rely on boolean statements to determine the result. If the condition established by the boolean is **true**, the block of code will be run; if not, it won't.
+### Boolean Expressions
 
-### Different operators that are often used in conditionals
+A `boolean` as stated before are a primitive type that holds a `true` or `false`. Conditionals rely on booleans to determine the result. If the condition established by the boolean is `true`, the block of code will be run; if not, it won't. Of course there are ways to manipulate the boolean statement. We do this by using boolean expressions; the most common boolean operators 
+are listed below.
 
 *   `&&` - and
 *   `||` - or
@@ -28,18 +23,37 @@ A **boolean** is essentially a true or false statements. Conditionals rely on bo
 An example of this would be, if I have peanut butter and bread, make a peanut butter sandwich.
 
 ```java
-boolean peanutButter; // assigned true or false based on having peanut butter or not;
-boolean bread; // assigned true or false based on having bread or not;
+boolean peanutButter = true; // assigned true or false based on having peanut butter or not;
+boolean bread = true; // assigned true or false based on having bread or not;
 
-if(peanutButter && bread) {
-    makeSandwich();
+boolean canMakeSandwich = peanutButter && bread; // true.
 }
 ```
-Using the and operator, the overall boolean will not be true unless both conditions are met. What would happen if we replaced the and operator with an or operator?
+Using the and operator, the overall boolean will not be true unless both conditions are met. What would happen if we changed one of the trues to falses? Changed the & to ||?
 
+## If Statements
+An if/then statement are types of conditionals 
 
-### if/else statements
-An if/else statement are the same thing as if/then statements except its multiple combined
+```java
+if(boolean) {
+    result();
+}
+
+```
+### else statements
+An else statement is the block of code that runs if the if statement does not. 
+
+```java
+
+if(boolean) {
+     result();
+} else {
+     result2(); // runs if the boolean returns false
+}
+```
+### if/else conditional statements
+An if/else conditional statement are similar to if-then statements, except if the first block of code is not run, there are additional conditional statements. in 
+
 ```java
 if(conditional) {
     result;
@@ -49,9 +63,11 @@ if(conditional) {
     result3;
 }
 ```
+
 An example would be, if you have peanut butter and bread than make a peanut butter sandwich
 if you dont then if you have jelly and bread then make a jelly sandwich
 if you dont then make pancakes
+
 ```java
 if(peanutButter && bread) {
     makePeanutButterSandwich();
@@ -61,29 +77,30 @@ if(peanutButter && bread) {
     makePancakes();
 }
 ```
-When making an if/else statement you can add as many or as little else if statemtnts as you want even doing 0
-```java
-if(peanutButter && Bread) {
-   makePeanutButterSandwich();
-} else {
-   makePancakes();
-}
-```
+
+When making an if/else statement you can add as many or as little else if statements. You can also choose to not include an else statements and just have the `if`.
+
 ### switch/case statements
-A switch case is like a fancy if else statemnt so you can write if else statements easily
-The subject is first evaluated, then it will go through the cases and see if there is a match, if there is
-it will do the code that follows the case. Default is what happens when no case works it is optional
+A switch case is like a fancy if else statement.
+
+The code attempts to match the subject to each of the cases; it creates a boolean statement `subject == case`. If any of the statements return true, it will do the code that follows the case. Default is what happens when no case works.
+
 ```java
 switch(subject)
-    case firstTry:
+    case caseOne:
         result1;
-    case secondTry:
+        break;
+    case caseTwo:
         result2;
+        break;
     default:
-        result3;
+        defaultResult;
+        break;
 ```
+
 An example of this would be if you have jelly, make a jelly sandwich, if you have peanut butter make a peanut butter sandwich,
 or else make pancakes
+
 ```java
 switch(foodSpread) {
     case PeanutButter:
@@ -94,6 +111,6 @@ switch(foodSpread) {
         makePancakes();
 }
 ```
-Loops are another type of control flow, but they were covered sepeartely in the loops category
+Loops are another type of control flow, but they were covered separately in the loops category
 ## Practice Project
 
