@@ -1,9 +1,10 @@
-1. # Loops
+# Control Flow Continued
 Loops are features used to run through the same block of code multiple times. 
 
 There are two main types of loops, while loops and for loops for our purposes we mostly
 use for loops but you will still learn while loops as those are still used
 
+##While-Loops
 while loops are the simplist, they are while one thing is true it does another thing.
 ```java
 while(conditional){
@@ -16,27 +17,26 @@ while(cupsOfCookieDough > 1) {
      makeCookies();
 }
 ```
-for loops are loops used when the number of times that you have been through the loop is important
-There is a varaible called i included in most but it may also be named k or j, this varaible usually
-the number of times you've been through the loop but could also be the number of times you have left or another number
-the i++ or i-- is iteritive, so everytime you go through the loop the i is changed by a value of 1 either greater or less 
+
+## For-Loops
+For-loops are loops used when you want to preform an action a definite number of times. Even though, while-loops can preform a similar task to for-loops by defining, checking and incrementing a variable for loops take up less space and the variable used is local to the loop so it isn't used for an arbitrary reason.
+
+###Structure of For-Loops
+Unlike their while-loop counterparts for-loops define a variable, have their condition and increment their variable all in one set of parentheses.
+
 ```java
-for(int i = 0; i < 10; i++) {
-     code;
+for(Define; Condition; Increment) {
+     //code
 }
 ```
-An example of this is that you could want to make 10 sandwiches
+
+We define the incrementing variable as `i` and assign it the value 0. Immediately after we check if the condition `i < 10` is `false`, otherwise we execute the code in the for-loop to do 
 ```java
 for(int i = 0; i < 10; i++) {
       makeSandwich();
 }
 ```
-Another way you could do it is
-```java
-for(int i = 10; i > 0; i--) {
-     makeSandwich();
-}
-```
-# robot code uses
+
+##do-while loops
 
 # Practice Project
