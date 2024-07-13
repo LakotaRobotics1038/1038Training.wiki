@@ -4,8 +4,8 @@ Loops are features used to run through the same block of code multiple times.
 There are two main types of loops, while loops and for loops for our purposes we mostly
 use for loops but you will still learn while loops as those are still used
 
-##While-Loops
-while loops are the simplist, they are while one thing is true it does another thing.
+## While-Loops
+While loops are the simplest loops that repeatedly executes code until its condition is no longer true.
 ```java
 while(conditional){
     result;
