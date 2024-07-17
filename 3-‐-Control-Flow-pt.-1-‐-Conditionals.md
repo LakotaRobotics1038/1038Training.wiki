@@ -118,16 +118,16 @@ There is a shorthand for if/else statements. Instead of writing:
 
 ```java
 if (condition) {
-  result1;
+  variable = result1;
 } else {
-  result2;
+  variable = result2;
 }
 ```
 
 You can simply write:
 
 ```java
-condition ? result1 : result2;
+variable = condition ? result1 : result2;
 ```
 
 However this is less readable and nobody likes doing it (coughcoughWes)
