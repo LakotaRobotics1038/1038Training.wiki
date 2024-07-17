@@ -111,6 +111,10 @@ switch(foodSpread) {
         makePancakes();
 }
 ```
-Loops are another type of control flow, but they were covered separately in the loops category
-## Practice Project
+Loops are another type of control flow, but they will be covered separately in the loops category.
 
+## Practice Project
+1. Go back to the Pokemon class from the last chapter. 
+2. Pokemon attacks can miss. Write an if/then statement that takes a number, and compares it to another number. IF the number is greater, the attack will miss. If the number is smaller, it will not.
+3. Create a String variable called evolutionStatus. 
+4. Pokemon types are super effective against other types. Your Pokemon has a type. Create a variable called enemyType. Create a switch/case statement that matches the enemy type to each of the types your Pokemon is super effective/ineffective against. If your Pokemon is super effective against the enemy, assign that fact to a variable. 
