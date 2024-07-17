@@ -25,7 +25,7 @@ while(cupsOfCookieDough > 1) {
 For-loops are loops used when you want to perform an action a definite number of times. Even though while-loops can preform a similar task to for-loops by defining, checking and incrementing a variable, for loops take up less space. The variable used is local to the loop. This means it can't be accessed outside of the loop.
 
 ### Structure of For-Loops
-Unlike their while-loop counterparts for-loops define a variable, have their condition and increment their variable all in one set of parentheses.
+Unlike while-loops, for-loops define a variable, have their condition and increment their variable all in one set of parentheses.
 
 ```java
 for(Define; Condition; Increment) {
@@ -33,7 +33,7 @@ for(Define; Condition; Increment) {
 }
 ```
 
-We define the incrementing variable as `i` and assign it the value 0. Immediately after we check if the condition `i < 10` is `false`, otherwise we execute the code in the for-loop to do
+We often define the incrementing variable as `i` and assign it the value 0. Immediately after we check if the condition `i < 10` is `false`, otherwise we execute the code in the for-loop to do
 
 ```java
 for(int i = 0; i < 10; i++) {
@@ -41,6 +41,14 @@ for(int i = 0; i < 10; i++) {
 }
 ```
 
-## do-while loops
+## Nested For Loop
+A nested for loop is a combination of multiple for loops used to have multiple iterating variables in a program.
+```java
+for (int i = 0; i < 10; i++) {
+    for (int j = 0; j < 10; j++) {
+        // Code Here:
+    }
+}
+```
 
 # Practice Project
