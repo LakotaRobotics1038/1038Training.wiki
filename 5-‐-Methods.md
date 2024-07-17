@@ -1,9 +1,11 @@
-<p>A method is a block of code that runs when called. You are able to pass data to a method in the form of parameters.</p>
-<pre><code>static void MethodName(parameter) {
+A method is a block of code that runs when called. You are able to pass data to a method in the form of parameters.
+```java
+static void MethodName(parameter) {
 &emsp;// Insert Code Here:
-}</code></pre>
-<p>MethodName is set as the name of the method. Static defines the method as belonging to the main class. Void defines the method to not return a value. This can be changed to the returned value's type if a value to return is present.</p>
-<h2>How do you Access a Method?</h2>
+}
+```
+`MethodName` is set as the name of the method. `Static` defines the method as belonging to the `main` class. `Void` defines the method to not return a value. This can be changed to the returned value's type if a value to return is present. An example of this would be changing the return types value to `int`, `double`, or `float` instead of `void` to represent the return type of the method.
+## How do you Access a Method?
 <p>A method is able to be accessed by typing the name of the method followed by parenthesis containing the parameters needed. If no parameters are needed, the parenthesis could still be left blank.</p>
 <pre><code>MethodName(Parameters)</code></pre>
 <h2>How Would I Use Methods in Encapsulation?</h2>
