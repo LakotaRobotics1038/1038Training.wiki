@@ -130,7 +130,19 @@ You can simply write:
 variable = condition ? result1 : result2;
 ```
 
-However this is less readable and nobody likes doing it (coughcoughWes)
+However this is less readable so it is preferred to be used only for return statements
+
+## FRC EXAMPLE
+When we run auton on the our robots we have to check what side of the field we're on so that the robot is facing the right direction .
+
+```java
+ this.alliance = alliance.get();
+ if (this.alliance == Alliance.Blue) {
+    new Rotation2d(270);
+ } else if (this.alliance == Alliance.Red) {
+    new Rotation2d(90);
+ }
+```
 
 ## Practice Project
 1. Go back to the Pokemon class from the last chapter. 
