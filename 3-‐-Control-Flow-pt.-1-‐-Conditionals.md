@@ -113,6 +113,25 @@ switch(foodSpread) {
 ```
 Loops are another type of control flow, but they will be covered separately in the loops category.
 
+## If Statement Shorthand
+There is a shorthand for if/else statements. Instead of writing:
+
+```java
+if (condition) {
+  result1;
+} else {
+  result2;
+}
+```
+
+You can simply write:
+
+```java
+condition ? result1 : result2;
+```
+
+However this is less readable and nobody likes doing it (coughcoughWes)
+
 ## Practice Project
 1. Go back to the Pokemon class from the last chapter. 
 2. Pokemon attacks can miss. Write an if/then statement that takes a number, and compares it to another number. IF the number is greater, the attack will miss. If the number is smaller, it will not.
