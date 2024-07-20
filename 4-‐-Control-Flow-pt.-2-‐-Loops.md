@@ -51,4 +51,13 @@ for (int i = 0; i < 10; i++) {
 }
 ```
 
+# FRC Example
+In this example we use a for-loop to run through a collection of x positions on a screen
+```java
+for (int i = 0; i < visionData.size(); i++) {
+   if (visionData.get(i).getTarget() == target) {
+      return visionData.get(i).getX();
+   }
+}
+```
 # Practice Project
