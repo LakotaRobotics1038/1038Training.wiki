@@ -9,21 +9,21 @@ When declaring a variable, the very first thing that you write is the accessor t
 The data stored in a variable comes in 8 different types
    1. Integers `int` - Holds a non-decimal number of a value between -2147483648 and 2147483647
    2. Longs `long` - Holds larger non-decimal numbers (between -9223372036854775808 and 9223372036854775807)
-   3. Shorts `short` - holds smol non-decimal number (between -32768 and 32767)
+   3. Shorts `short` - holds small non-decimal number (between -32768 and 32767)
    4. Doubles `double` - Holds a number which can be a decimal.
    5. Float 'float' - Also holds a number which can be a decimal. Don't bother using this one though.
-   6. Byte `byte` - Holds a 8 digits of binary, 128 to -127. 
-   7. Character `char`- Holds a single character, 'A' 
+   6. Byte `byte` - Holds a 4-bit number from, -127 to 128. 
+   7. Character `char`- Holds a single character, ('A', '8', '$', etc.) with an ASCII representation from -127 to 128.
    8. Boolean `boolean`- Holds a true or a false value.
 
 Note: Strings are not one of the 8 primitive types. They are technically arrays of chars. 
 
 In addition, variables can also contain **objects** like the ones we make using classes. We can create an **instance variable** of the Acquisition class from earlier.
-When declaring a variable setting the variable types decides what can be stored in that variable. You can store an 96 in an `int` variable but you can't put 96 in a `boolean`. You can put 99.03 in a `double` but not in an `int`.
+When declaring a variable setting the variable types decides what can be stored in that variable. You can store an 96 in an `int` variable but you can't put 96 in a `boolean`, as it is unable to hold numbers. You can put 99.03 in a `double` but not in an `int` since it can't have decimals.
 
 #### Enums
 
-An enum is a special collection of data. You can create an enum (a brand new data type), for example `StarterTypes`, that contains different pieces of data; for example 'FIRE', 'WATER', or 'GRASS'. These pieces of data are constants that can be used in different variables. 
+An `enum` is a special collection of data. You can create an `enum` (a brand new data type), for example `StarterTypes`, that contains different pieces of data; for example 'FIRE', 'WATER', or 'GRASS'. These pieces of data are constants that can be used in different variables. 
 
 ```java
 
@@ -51,10 +51,9 @@ When declaring a variable it is important to identify what can access it. Variab
 Using the `private` keywords in java is called encapsulation. This is the java concept where you hide a variable, method or object from other classes to keep code clean and avoid code from being called when it shouldn't.
 
 ### Naming
-As long as you don't use special characters (excluding underscore) the code should always compile, of course there is an agreed upon way of writing variables so it is easy for everyone to understand others code.
-   1. Like how classes are capitalized, variables are camelCase, where the first letter is lowercase but every word after is capitalized. eg. lakotaRobotics.
-   2. No spaces in variable names, when naming certain constants you might want to use CONSTANT_CASE where each letter is capitalized and there are 
-      underscores in between words. eg. MOTOR_PORT
+As long as you don't use special characters (excluding underscore) the code should always compile, of course there is an agreed upon way of writing variables, so it is easy for everyone to understand others code.
+   1. Like how classes are capitalized, variables are meant to be written in camelcase, where the first letter is lowercase but every word after is capitalized. eg. lakotaRobotics.
+   2. No spaces in variable names, when naming certain constants, you want to capitalize every letter and add underscores between words. This method of naming has multiple names, with some being screaming snake case, macro case, and constant case.
    3. It is in your best interest not to use one-letter variable names, except for temporary variables such as in loops (coming later). If you must shorten a non-temporary variable it is preferred to use 3 letters. Horizontal -> hor
 
 #### Example
