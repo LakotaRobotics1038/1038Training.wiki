@@ -18,8 +18,8 @@ As stated before, booleans are a primitive type with a `true` or `false` value. 
 *   `<=` - lesser than or equal to
 
 To create a conditional expression with multiple conditions, you can use compound conditional statements:
-* || - or (either condition(s) can be true for the code to run)
-* && - and (all conditions need to be true for the code to run)
+* `||` - or (either condition(s) can be true for the code to run)
+* `&&` - and (all conditions need to be true for the code to run)
 
 Example: If I have peanut butter and bread, make a peanut butter sandwich.
 
