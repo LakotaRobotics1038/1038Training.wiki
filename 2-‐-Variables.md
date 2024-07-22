@@ -1,8 +1,8 @@
-# Variables are containers for storing data
-We can store data like numbers and single characters inside a variable, we can also manipulate that variable's value.
+# What Are Variables
+Variables are containers for storing data. We can store data like numbers and single characters inside a variable, we can also manipulate that variable's value.
 
 ## Declaring a variable
-When declaring a variable the very first thing that you write is the accessor type. There are 4 types of Accessor types, these apply to variables, methods and even classes:
+When declaring a variable, the very first thing that you write is the accessor type. There are 4 types of Accessor types, these apply to variables, methods and even classes:
 
 ### Data Types
 
