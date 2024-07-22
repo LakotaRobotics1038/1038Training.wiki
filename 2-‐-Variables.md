@@ -11,7 +11,7 @@ The data stored in a variable comes in 8 different types
    2. Longs `long` - Holds larger non-decimal numbers (between -9223372036854775808 and 9223372036854775807)
    3. Shorts `short` - holds small non-decimal number (between -32768 and 32767)
    4. Doubles `double` - Holds a number which can be a decimal.
-   5. Float 'float' - Also holds a number which can be a decimal. Don't bother using this one though.
+   5. Float `float` - Also holds a number which can be a decimal. Don't bother using this one though.
    6. Byte `byte` - Holds a 4-bit number from, -127 to 128. 
    7. Character `char`- Holds a single character, ('A', '8', '$', etc.) with an ASCII representation from -127 to 128.
    8. Boolean `boolean`- Holds a true or a false value.
