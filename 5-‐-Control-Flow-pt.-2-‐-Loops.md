@@ -51,11 +51,23 @@ for (int i = 0; i < 10; i++) {
 }
 ```
 
+This is useful when creating more complex logical problems.
+
 # FRC Example
 In this example we use a for-loop to run through a collection of x positions in `visionData`. We do this by iterating through the loop until the integer `i < visionData.size()` which 
+
+
+In this example, we run the LiftDownCommand until the lift is no longer in the up position.
+
 ```java
 while(this.isLiftUp == true){
    new LiftDownCommand();
 }
 ```
 # Practice Project
+
+
+
+# Practice Project 2
+
+
