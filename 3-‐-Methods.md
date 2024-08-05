@@ -11,4 +11,6 @@ Methods are blocks of code that run when called, these are used when the code bl
 
 ## Accessor Methods
 
-## 
+## Practice Project
+
+## Practice Project 2
