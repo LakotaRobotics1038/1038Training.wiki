@@ -115,3 +115,6 @@ Loops are another type of control flow, which you will learn about next.
 1. Continue with your pokemon project
 2. Make two pokemon with either the string of "Grass", "Fire", and "Water"
 3. 
+
+
+## Practice Project 2
