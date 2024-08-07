@@ -6,6 +6,8 @@ When you declare a method you provide it a method signature, this decides what c
 ```java
 AccessorType static ReturnType MethodName(parameters)
 ```
+* **AccessorType** - The well known Public, Private, Protected and Default.
+* **Static** - The keyword static is optional, by using it in the signature, the method can be used without the class it is in being instantiated.
 
 ## Calling Methods
 
