@@ -10,10 +10,14 @@ AccessorType static ReturnType MethodName(parameters)
 * **Accessor Type** - The well known `Public`, `Private`, `Protected` and `Default`.
 * **Static** - The keyword static is optional, by using it in the signature, the method can be used without the class it is in being instantiated.
 * **Return Type** - The return type is the object or data type that is being returned by the method. If your method doesn't return a value you can instead use the `void` keyword.
-* **Method Name** - This is the name of the method, method names follow a strict CapitalCase. Method names are often verbal statements.
-* **Parameters** - This is the inputs of a method, when you put e
+* **Method Name** - This is the name of the method, there are conventions that programmers use when naming methods to make them more recognizable to other programmers. These conventions are to use CapitalCase and that methods are verbs or verbal phrases.
+* **Parameters** - This is the inputs of a method, you when java
 
 ## Calling Methods
+You can refer to a method by calling it's name and parameters like
+```java
+DragonBall
+```
 
 ## Return Statements
 
