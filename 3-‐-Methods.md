@@ -45,9 +45,15 @@ The inputs of a method
 ### Parameters and Constructors
 In the Java Class page we talked about a constructor, which we described as "special methods" and like methods Constructors have Parameters
 ```java
-   public VerySeriousConstructor(parameters){
+Public class SeriousObj{
+   Type LvlOfSeriousness;
+   
+   public SeriousObj(Type VarName){
+       LvlOfSeriousness = VarName;
    }
+}
 ```
+This means when we call a constructor of a class you can set values of the class as you instantiate it. A problem with this however is that if we make
 
 ## Accessor Methods
 
