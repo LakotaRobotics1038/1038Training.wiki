@@ -5,7 +5,7 @@ When you declare a method you provide it a method signature, this decides what c
 
 ### Method Signature
 ```java
-AccessorType static ReturnType MethodName(parameters)
+AccessorType static ReturnType MethodName(ParameterType VarName)
 ```
 * **Accessor Type** - The well known `Public`, `Private`, `Protected` and `Default`.
 * **Static** - The keyword static is optional, by using it in the signature, the method can be used without the class it is in being instantiated.
@@ -14,9 +14,9 @@ AccessorType static ReturnType MethodName(parameters)
 * **Parameters** - This is the inputs of a method, you when java
 
 ## Calling Methods
-You can refer to a method by calling it's name and parameters like
+
 ```java
-DragonBall
+MethodName(Parameter)
 ```
 
 ## Return Statements
