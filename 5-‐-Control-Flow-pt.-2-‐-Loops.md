@@ -21,6 +21,16 @@ while(cupsOfCookieDough > 1) {
 }
 ```
 
+### Do-While Loops 
+A special type of while loop in which the code in the block is guaranteed to run once before the while's condition (now placed below) is checked.
+
+```java
+do {
+     // code to be executed at least once
+}
+while (contition);
+```
+
 ## For-Loops
 For-loops are loops used when you want to perform an action a definite number of times. Even though while-loops can preform a similar task to for-loops by defining, checking and incrementing a variable, for loops take up less space. The variable used is local to the loop. This means it can't be accessed outside of the loop.
 
