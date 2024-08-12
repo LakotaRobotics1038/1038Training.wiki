@@ -3,23 +3,41 @@ Methods are a block of code that once declared runs. We use methods when we want
 # Method Syntax
 When you declare a method you provide it a method signature, this decides what can use the method and how, the inputs and outputs of the method and the name of the method.
 
-### Method Signature
+## Method Signature and Declaring Methods
 ```java
-AccessorType static ReturnType MethodName(ParameterType VarName)
+AccessorType static ReturnType MethodName(ParameterType VarName){
+    return Var;
+}
 ```
 * **Accessor Type** - The well known `Public`, `Private`, `Protected` and `Default`.
 * **Static** - The keyword static is optional, by using it in the signature, the method can be used without the class it is in being instantiated.
-* **Return Type** - The return type is the object or data type that is being returned by the method. If your method doesn't return a value you can instead use the `void` keyword.
+* **Return Type** - The return type is the object or data type that is being returned by the method. If your method doesn't return a value you can instead use the `void` keyword. A method with a return type must return a variable of the same type at some point in the method.
 * **Method Name** - This is the name of the method, there are conventions that programmers use when naming methods to make them more recognizable to other programmers. These conventions are to use CapitalCase and that methods are verbs or verbal phrases.
 * **Parameters** - This is the inputs of a method, you declare them like variables in the method's parentheses. When calling the method you assign the parameters values so that they can be referred to inside the method.
 
 ## Calling Methods
-After you've declared your method you can call the method based on 
+After you've declared your method you can call the method by writing it's name and putting in the requested parameters for the program to run the code block in the method.
 ```java
-MethodName(Parameter)
+   MethodName(Parameter)
 ```
 
 ## Return Statements
+Methods don't only have inputs, they also have storable outputs called returns. A method with a return type in it's signature must return a variable with the same type in the code block.
+```java
+public int UsePhysicalMove(){
+   int damage = 50;
+   return damage;
+}
+```
+Whenever you return a value the method code block instantly ends. This means you can return a value while in a loop to break the loop, like so.
+```java
+private Object SearchBox(){
+   String boxContents = "Orange Note"
+   return "Empty";
+   return boxContents;
+}
+```
+The values in 
 
 ## Parameters
 
