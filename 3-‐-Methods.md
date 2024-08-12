@@ -37,11 +37,17 @@ private Object SearchBox(){
    return boxContents;
 }
 ```
-The values in 
+The method `SearchBox()` will always return "Empty" because it is the first return statement that will run ending the `SearchBox()` method
 
 ## Parameters
+The inputs of a method 
 
 ### Parameters and Constructors
+In the Java Class page we talked about a constructor, which we described as "special methods" and like methods Constructors have Parameters
+```java
+   public VerySeriousConstructor(parameters){
+   }
+```
 
 ## Accessor Methods
 
