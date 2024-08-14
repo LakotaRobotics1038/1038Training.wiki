@@ -26,12 +26,17 @@ When you make a child class extend a parent class you make the child class share
        System.out.println("Why in the world are they called sweat BEES!");
     }
 ```
-Of course the if statement will always print true due to the fact Sweat Bees are in fact a type of bee...(I double checked). But this can help if you're designing an object to take in specific classes, like a zoo exhibit only accepting animals from the felis genus.
+Of course the if statement will always print true due to the fact Sweat Bees are in fact a type of bee...(I double checked). But this can help if you're designing an object to take in specific objects in variables, like bee hive only accepting Bees of the same species.
 
 ## Abstraction
-Sometimes the parent class is not a clear cut object that doesn't hold any values or .
+Sometimes the parent class is not a clear cut object that can hold values like the concept of an insect. There are examples of insects like ants, flies and bees but just vehicles without any definable traits don't exist. So in programming we use abstract classes to define umbrella terms like an insect so that when we make more defined child classes like bees that are also insects.
 
-### Defining the Hive
-An insectologist wants an application that can store data on different types of bees in the laboratory, of course bees come with a lot of data. Many attributes and features all bees have in common like wings and eusocial behaviors, but each type of bee has slightly different classifications, habitats and behaviors. It's your job to design and program an application to be able to house features of generic bees and store data of sub species properly.
+```java
+public abstract class Insect{
+ int numLegs = 6;
+}
+```
+## 
 
-First let's make a `main` class and call it `App.java`, this is where we will be calling the majority of our methods and data. Second let's make a class called `LabSpecimens.java`, this is where our bee objects will be stored to give us a centralized place to store bees. Make `LabSpecimens.java` a singleton and declare an `arraylist` called `bees` that can store `bee` objects. Make sure there is a getter method for `bees` and because it's an `arraylist` we don't need to make a setter method for it.
+### Super Keyword
+##
