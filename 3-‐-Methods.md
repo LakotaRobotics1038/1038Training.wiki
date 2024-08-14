@@ -54,9 +54,9 @@ Public class SeriousObj{
 }
 ```
 This means when we call a constructor of a class you can set values of the class as you instantiate it. A problem with this however is that if we make multiple objects they will all have the same level seriousness. To get around this issue there is a keyword for objects to be able to refer to themselves.
-### This Keyword
 
 ## Accessor Methods
+
 
 ## Practice Project
 
