@@ -29,7 +29,7 @@ When you make a child class extend a parent class you make the child class share
 Of course the if statement will always print true due to the fact Sweat Bees are in fact a type of bee...(I double checked). But this can help if you're designing an object to take in specific classes, like a zoo exhibit only accepting animals from the felis genus.
 
 ## Abstraction
-Sometimes the parent class shouldn't be able to instantiated
+Sometimes the parent class is not a clear cut object that doesn't hold any values or .
 
 ### Defining the Hive
 An insectologist wants an application that can store data on different types of bees in the laboratory, of course bees come with a lot of data. Many attributes and features all bees have in common like wings and eusocial behaviors, but each type of bee has slightly different classifications, habitats and behaviors. It's your job to design and program an application to be able to house features of generic bees and store data of sub species properly.
