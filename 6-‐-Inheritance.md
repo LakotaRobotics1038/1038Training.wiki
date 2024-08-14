@@ -33,9 +33,15 @@ Sometimes the parent class is not a clear cut object that can hold values like t
 
 ```java
 public abstract class Insect{
- int numLegs = 6;
+   int numLegs = 6;
+   double mass;
+   public Insect(double m){
+      this.mass = m
+   }
+   public abstract void move();
 }
 ```
+
 ## 
 
 ### Super Keyword
