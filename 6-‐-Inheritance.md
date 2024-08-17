@@ -29,7 +29,7 @@ When you make a child class extend a parent class you make the child class share
 Of course the if statement will always print true due to the fact Sweat Bees are in fact a type of bee...(I double checked). But this can help if you're designing an object to take in specific objects in variables, like bee hive only accepting Bees of the same species.
 
 ## Abstraction
-Sometimes the parent class is not a clear cut object that can hold values like the concept of an insect. There are examples of insects like ants, flies and bees but just vehicles without any definable traits don't exist. So in programming we use abstract classes to define umbrella terms like an insect so that when we make more defined child classes like bees that are also insects.
+Sometimes the parent class is not a clear cut object that can hold values, such as the concept of an insect. There are examples of insects like ants, flies and bees but just vehicles without any definable traits don't exist. So in programming we use abstract classes to define umbrella terms like an insect so that when we make more defined child classes like bees that are also insects.
 
 ```java
 public abstract class Insect {
