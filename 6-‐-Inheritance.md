@@ -33,8 +33,8 @@ Sometimes the parent class is not a clear cut object that can hold values like t
 
 ```java
 public abstract class Insect{
-   int numLegs = 6;
-   double mass;
+   private int numLegs = 6;
+   private double mass;
    public Insect(double m){
       this.mass = m
    }
@@ -42,7 +42,21 @@ public abstract class Insect{
 }
 ```
 
-## 
+The abstract class above is a bare minimum representation of an abstract Insect class that can be extended, however we can't instantiate abstract objects because it is the concept of an insect. To avoid this issue we extend the 
 
 ### Super Keyword
-##
+```java
+public class Bee extends Insect{
+   public Bee(double m){
+      super(m);
+   }
+}
+```
+
+
+### Abstract Methods
+You might also notice that certain 
+
+## Interfaces
+# Practice Project
+# Practice Project x2
