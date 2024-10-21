@@ -59,5 +59,3 @@ This means when we call a constructor of a class you can set values of the class
 
 
 ## Practice Project
-
-## Practice Project 2
