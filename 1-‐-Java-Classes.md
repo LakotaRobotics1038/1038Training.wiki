@@ -1,5 +1,5 @@
 #  What is a Java Class
-Java is an object-oriented programming language. This means that it relies on classes that act as blueprints for objects. Java classes can contain both attributes and actions, for example a ball has attributes such as color and size, and actions such as rolling. 
+Java is an object-oriented programming language. This means that it relies on classes that act as blueprints for objects. Java classes can contain both attributes and actions. An example of this would be a dog park, which has attributes such as maximum capacity and current dogs, and actions such as adding and removing dogs.
 
 We use classes in Java to instantiate objects. Which means we turn the Java class blueprints to usable objects.
 ## How to make the simplest class
@@ -15,8 +15,8 @@ For example:
 
 
 ```java
-    class Ball { 
-    
+    class DogPark {
+        // Code
     }
 ```
 
@@ -28,9 +28,9 @@ You should try to follow the examples we provide in a practice file using VS cod
 
 The `public` keyword means that this class is able to be referenced by any other class. In the example before, we did not give that class a `public` keyword, this means it is `default` meaning it can be accessed by classes in it's folder.
 
-Ball.java is technically a perfectly fine Java class. However most Java classes also have both **properties** (variables) and **actions** (methods).
+DogPark.java is technically a perfectly fine Java class. However most Java classes also have both **properties** (variables) and **actions** (methods).
 
-This class contains a **main method**. A main method is how you start an application. There are other types of methods but we will cover them in a different section. **Main method**'s have specific required keywords, a main method is written as `public static void main(String[] args);`.
+This class contains a **main method**. A main method is how you start an application. Other types of methods will be covered in a different section. Main methods have specific required keywords, a main method is written as `public static void main(String[] args) {}`.
 
 ```java
     public class Main {
@@ -50,14 +50,16 @@ To instantiate a class, we use the constructor to create an object that includes
 
 
 ```java
-     public class Inventory{
-        private Ball rubberBall = new Ball();
-        public Inventory(){
-
+    public class DogPark {
+        private final int maximumCapacity;
+        private int currentCapacity;
+        public DogPark(int maximumCapacity, int currentCapacity) {
+            this.maximumCapacity = maximumCapacity;
+            this.currentCapacity = currentCapacity;
         }
-     }
+    }
 ```
-In the class `Inventory`, we declare and assign a `Ball` object inside the Inventory, in which we call `new Ball()` the constructor of the Ball class. This makes a new Ball object and assigns it to the variable `ball`. This new object has all the attributes of a ball (i.e. color, size) and all the properties (i.e. rolling, whatever else balls do).
+In the class `DogPark`, we declare and assign a `maximumCapacity` and `currentCapacity` inside. The constructor of the class sets the `maximumCapacity` and `currentCapacity` variables. This causes the class to now have the values of the variables in the attributes.
 
 
 
