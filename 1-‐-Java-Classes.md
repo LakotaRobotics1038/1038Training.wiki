@@ -53,6 +53,7 @@ To instantiate a class, we use the constructor to create an object that includes
     public class DogPark {
         private final int maximumCapacity;
         private int currentCapacity;
+
         public DogPark(int maximumCapacity, int currentCapacity) {
             this.maximumCapacity = maximumCapacity;
             this.currentCapacity = currentCapacity;
