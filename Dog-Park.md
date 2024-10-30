@@ -1,0 +1,1 @@
+This is a multi-part project aimed at testing your ability to read UML and understand programming principles and concepts
