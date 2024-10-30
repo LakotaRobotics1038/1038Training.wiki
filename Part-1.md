@@ -2,6 +2,7 @@
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-771fffb7-7fff-8238-18f9-c62f9d410b99"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;"><span style="font-size:20pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Part 1</span></h1><h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:6pt;"><span style="font-size:16pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UML of Dog Park</span></h2><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 DogPark
+
 -name : String
 
 -maxCapacity : int-currentCapacity : int
