@@ -62,7 +62,7 @@ Accessor Methods are how we use private variables. We often make variables priva
 ### Getter Methods
 
 Getter methods are how we get the value of different variables that are private
- ''' java
+ ``` java
 public class DogPark {
     private int maxCapacity;
 
@@ -70,13 +70,13 @@ public class DogPark {
         return maxCapacity;
     }
 }
-''' 
+```
 
 ### Setter Methods 
 
 Setter Methods are methods that we use in order to set the value of our private variables. These methods have a parameter of the same value we are setting so we are able to pass in whatever value we want our variable to be.
 
-'''java
+```java
 public class DogPark {
     private int maxCapacity;
 
@@ -84,5 +84,5 @@ public class DogPark {
         this.maxCapacity = maxCapacity;
     }
 }
-
+```
 ## Practice Project
