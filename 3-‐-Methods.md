@@ -30,13 +30,14 @@ public int openDogPark(){
 ```
 Whenever you return a value the method code block instantly ends. This means you can return a value while in a loop to break the loop, like so.
 ```java
-private Object searchBox(){
-   String boxContents = "Orange Note"
-   return "Empty";
-   return boxContents;
+private int currentCapacity = 4;
+
+private int getCurrentCapacity(){
+   return 0;
+   return currentCapacity;
 }
 ```
-The method `searchBox()` will always return "Empty" because it is the first return statement that will run ending the `searchBox()` method
+The method `getCurrentCapacity()` will always return 0 because it is the first return statement that will run ending the `currentCapacity()` method
 
 ## Parameters
 The inputs of a method 
@@ -44,17 +45,44 @@ The inputs of a method
 ### Parameters and Constructors
 In the Java Class page we talked about a constructor, which we described as "special methods" and like methods Constructors have Parameters
 ```java
-Public class SeriousObj{
-   Type lvlOfSeriousness;
+Public class DogPark{
+   int maxCapacity;
    
-   public seriousObj(Type lvlOfSeriousness){
-       this.lvlOfSeriousness = lvlOfSeriousness;
+   public DogPark(int maxCapacity){
+       this.maxCapacity= maxCapacity;
    }
 }
 ```
-This means when we call a constructor of a class you can set values of the class as you instantiate it. A problem with this however is that if we make multiple objects they will all have the same level seriousness. To get around this issue there is a keyword for objects to be able to refer to themselves.
+This means when we call a constructor of a class you can set values of the class as you instantiate it. A problem with this however is that if we make multiple objects they will all have the same maxCapacity. To get around this issue there is a keyword for objects to be able to refer to themselves. The keyword is 'this' the 'this' keyword references the instance variable of the current object and not the passed in parameter.
 
 ## Accessor Methods
 
+Accessor Methods are how we use private variables. We often make variables private in order to prevent other classes from using them when they are not supposed to. The way we do this is by making methods called getter and setter methods. 
+
+### Getter Methods
+
+Getter methods are how we get the value of different variables that are private
+ ''' java
+public class DogPark {
+    private int maxCapacity;
+
+    public int getMaxCapacity() {
+        return maxCapacity;
+    }
+}
+''' 
+
+### Setter Methods 
+
+Setter Methods are methods that we use in order to set the value of our private variables. These methods have a parameter of the same value we are setting so we are able to pass in whatever value we want our variable to be.
+
+'''java
+public class DogPark {
+    private int maxCapacity;
+
+    public void setMaxCapacity(int maxCapacity) {
+        this.maxCapacity = maxCapacity;
+    }
+}
 
 ## Practice Project
