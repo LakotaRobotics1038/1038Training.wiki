@@ -18,15 +18,14 @@ AccessorType static ReturnType methodName(ParameterType varName){
 ## Calling Methods
 After you've declared your method you can call the method by writing it's name and putting in the requested parameters for the program to run the code block in the method.
 ```java
-   methodName(Parameter)
+   methodName(parameter)
 ```
 
 ## Return Statements
 Methods don't only have inputs, they also have storable outputs called returns. A method with a return type in it's signature must return a variable with the same type in the code block.
 ```java
-public int usePhysicalMove(){
-   int damage = 50;
-   return damage;
+public int openDogPark(){
+   this.isOpen = true;
 }
 ```
 Whenever you return a value the method code block instantly ends. This means you can return a value while in a loop to break the loop, like so.
