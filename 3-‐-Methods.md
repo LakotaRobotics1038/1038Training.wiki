@@ -18,7 +18,7 @@ AccessorType static ReturnType methodName(ParameterType varName){
 ## Calling Methods
 After you've declared your method you can call the method by writing it's name and putting in the requested parameters for the program to run the code block in the method.
 ```java
-   methodName(parameter)
+   methodName(parameter);
 ```
 
 ## Return Statements
