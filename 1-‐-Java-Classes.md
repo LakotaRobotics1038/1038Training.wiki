@@ -1,13 +1,12 @@
 #  What is a Java Class
-Java is an object-oriented programming language. This means that it relies on classes that act as blueprints for objects. Java classes can contain both attributes and actions. An example of this would be a dog park, which has attributes such as maximum capacity and current dogs, and actions such as adding and removing dogs.
+Java is an object-oriented programming language. This means that it relies on classes that act as blueprints for objects. Java classes can contain both attributes and actions, which describes the information an object stores and how it can manipulate data.
 
-We use classes in Java to instantiate objects. Which means we turn the Java class blueprints to usable objects.
+We use classes in Java to instantiate objects, meaning we turn the Java class blueprints to usable objects. These objects are what use attributes and actions.
 ## How to make the simplest class
 
 The important steps of making a simple Java class:
-   - Create a file called [name].java
-  - .java is what java compiler looks for to make your class
-  - add the keyword class to the start so java knows that you are making a class
+  - Create a file called [name].java (.java is what the java compiler uses to recognize a file)
+  - Next you'll declare your class using the 'class' keyword
   - follow it with the same name as your file
   - add curly braces to outline the class
 
@@ -15,18 +14,18 @@ For example:
 
 
 ```java
-    class DogPark {
+    class Main {
         // Code
     }
 ```
 
-Everything else in a class goes inside the curly braces.
+Code written between the curly braces are considered a part of the class.
 
-You should try to follow the examples we provide in a practice file using VS code.
+You should follow the examples we provide in a practice file using VS code.
 
 ## More complex Java Classes
 
-The `public` keyword means that this class is able to be referenced by any other class. In the example before, we did not give that class a `public` keyword, this means it is `default` meaning it can be accessed by classes in it's folder.
+Currently our java class lacks an **accessor keyword** making it's accessor type `default`. This means that only things inside the same folder as our class can use it meaning the 
 
 DogPark.java is technically a perfectly fine Java class. However most Java classes also have both **properties** (variables) and **actions** (methods).
 
