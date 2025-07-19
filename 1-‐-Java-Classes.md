@@ -25,24 +25,24 @@ You should follow the examples we provide in a practice file using VS code.
 
 ## More complex Java Classes
 
-Currently our java class lacks an **accessor keyword** making it's accessor type `default`. This means that only things inside the same folder as our class can use it meaning the 
+Currently our java class lacks an **accessor keyword** making it's accessor type `default`. This means that only things inside the same folder as our class can see and utilize it. Usually you want your classes to be **public** so that it can be seen and referenced, to do this write the `public` keyword before the class declaration.
 
-DogPark.java is technically a perfectly fine Java class. However most Java classes also have both **properties** (variables) and **actions** (methods).
+At this point `Main.java` is technically a perfectly fine Java class. However most Java classes also have both **attributes** (variables) and **actions** (methods).
 
-This class contains a **main method**. A main method is how you start an application. Other types of methods will be covered in a different section. Main methods have specific required keywords, a main method is written as `public static void main(String[] args) {}`.
+This class lacks a **main method**, the **action** used to start running all applications. Main methods have specific required keywords for the java compiler to recognize and find the method to begin running your program, a main method is written as `public static void main(String[] args) {}`.
 
 ```java
     public class Main {
-        public int x = 0; // the variable
+        public static long cerealCode = 91514525142120; // the variable
 
         public static void main(String[] args) {
            // the (main) method
         }
     }
 ```
-This class also contains a variable. We will talk more about variables in the variables chapter. But for now all you need to know is that they are properties that a class can have. 
+This class also contains a variable. We will talk more about variables in the variables chapter. But for now all you need to know is that they are **attributes** that a class have.
 
-## Classes also contain constructors. 
+## Constructors. 
 Constructors make an instance of the class they're in. This is called instantiating.
 
 To instantiate a class, we use the constructor to create an object that includes the properties and methods of the class. 
