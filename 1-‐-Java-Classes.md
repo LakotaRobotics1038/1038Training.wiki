@@ -32,66 +32,53 @@ At this point `Main.java` is technically a perfectly fine Java class. However mo
 This class lacks a **main method**, the **action** used to start running all applications. Main methods have specific required keywords for the java compiler to recognize and find the method to begin running your program, a main method is written as `public static void main(String[] args) {}`.
 
 ```java
-    public class Main {
-        public static long cerealCode = 91514525142120; // the variable
+    public class PantryApp{
+        public static int shelfSpace = 80; // An Attribute
 
         public static void main(String[] args) {
            // the (main) method
         }
     }
 ```
-This class also contains a variable. We will talk more about variables in the variables chapter. But for now all you need to know is that they are **attributes** that a class have.
+This class also contains a variable. We will talk more about variables in the variables chapter, for now all you need to know is that they are **attributes** that a class can have which describe the information a variable can hold.
 
 ## Constructors. 
-Constructors make an instance of the class they're in. This is called instantiating.
+Constructors make an instance of the class. This is called instantiating.
 
-To instantiate a class, we use the constructor to create an object that includes the properties and methods of the class. 
+To instantiate a class, we use the constructor to create an object that includes the properties and methods of the class. Constructors are the bridge between a class and the instantiation of a class.
 
 
 ```java
-    public class DogPark {
-        private final int maximumCapacity;
-        private int currentCapacity;
-
-        public DogPark(int maximumCapacity, int currentCapacity) {
-            this.maximumCapacity = maximumCapacity;
-            this.currentCapacity = currentCapacity;
+    public class CerealBox{
+        public CerealBox() {
         }
     }
 ```
-In the class `DogPark`, we declare and assign a `maximumCapacity` and `currentCapacity` inside. The constructor of the class sets the `maximumCapacity` and `currentCapacity` variables. This causes the class to now have the values of the variables in the attributes.
 
-
-
-Constructors can also take parameters, which are used to initialize attributes.
-
-In the case, of the class `Ball`, we assign the variable `color` inside the constructor, and then it is a parameter when we call `new Ball()`. To access the attributes of our 'ball' object, we use the '.' operator.
-
+This example, located in a file separate from the `PantryApp` class, is a class with a properly declared java class. All classes have constructors even if you don't declare it because the compiler creates a `default` one for the class.
 
 ```java
-     public class Ball {
-        private String color;
-        
-        public Ball () {
-            this.color = color;
+    public class PantryApp{
+        public static void main(String[] args){
+             CerealBox cerealBox = new CerealBox();
         }
-     }
+    }
 ```
+
+In the `main` method, we use the `CerealBox` class to declare an **object variable** and then assign it an `new` instance of the `CerealBox` class.
+
+Constructors can also take parameters in the parenthesis, which are used to initialize attributes.
 ```java
-     public class Inventory{
-        private Ball ball = new Ball();
-
-        public Inventory(){
-            // the inventory constructor. it is empty
+    public class CerealBox {
+        public CerealBox(int servingCount){
         }
-
-        public static void main(String[] args) {
-            System.out.println(ball.color); // this code prints the String 'red'
-        }
-     }
-
+    }
 ```
-## Creating Objects
+
+##System.out.println
+
+
+## Summary
 
 When you create an object, you are creating an instance of the class. As a result, you can access its methods and variables. When creating objects, there are four components: the declaration, the name, the instantiation, and the initialization. 
 * Declaration - The object type you are associating the variable with; this is typically the class name
