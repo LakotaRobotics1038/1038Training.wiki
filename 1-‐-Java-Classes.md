@@ -33,7 +33,7 @@ This class lacks a **main method**, the **action** used to start running all app
 
 ```java
     public class PantryApp{
-        public static int shelfSpace = 80; // An Attribute
+        public static CerealBox cerealBox; // An Attribute
 
         public static void main(String[] args) {
            // the (main) method
@@ -42,10 +42,10 @@ This class lacks a **main method**, the **action** used to start running all app
 ```
 This class also contains a variable. We will talk more about variables in the variables chapter, for now all you need to know is that they are **attributes** that a class can have which describe the information a variable can hold.
 
-## Constructors. 
+## Constructors
 Constructors make an instance of the class. This is called instantiating.
 
-To instantiate a class, we use the constructor to create an object that includes the properties and methods of the class. Constructors are the bridge between a class and the instantiation of a class.
+To instantiate a class, we use the declared constructor to create an object that includes the properties and methods of the class. Constructors are the bridge between a class and the instantiation of a class.
 
 
 ```java
@@ -55,7 +55,7 @@ To instantiate a class, we use the constructor to create an object that includes
     }
 ```
 
-This example, located in a file separate from the `PantryApp` class, is a class with a properly declared java class. All classes have constructors even if you don't declare it because the compiler creates a `default` one for the class.
+This example, located in a file separate from the `PantryApp` class, is a class with a properly declared java class and constructor. All classes have constructors even if you don't declare it because the compiler creates a `default` one for the class. We can instantiate objects by referencing the constructor with the `new` keyword like so:
 
 ```java
     public class PantryApp{
@@ -65,7 +65,7 @@ This example, located in a file separate from the `PantryApp` class, is a class 
     }
 ```
 
-In the `main` method, we use the `CerealBox` class to declare an **object variable** and then assign it an `new` instance of the `CerealBox` class.
+In the `main` method, we use the `CerealBox` class to declare an **object variable** and then assign it a `new` instance of the `CerealBox` class.
 
 Constructors can also take parameters in the parenthesis, which are used to initialize attributes.
 ```java
@@ -75,7 +75,14 @@ Constructors can also take parameters in the parenthesis, which are used to init
     }
 ```
 
-##System.out.println
+## Hello World
+```java
+    public class PantryApp {
+        public static void main(String[] args) {
+           // the (main) method
+        }
+    }
+```
 
 
 ## Summary
@@ -89,8 +96,8 @@ When you create an object, you are creating an instance of the class. As a resul
 ### Example
 
 ```java
-//Creating an object of type 'Ball' (the Ball class)
-Ball ball = new Ball();
+//Creating an object of type 'CerealBox' (the CerealBox class)
+CerealBox cerealBox= new CerealBox();
 ```
 
 Going through each of the components:
