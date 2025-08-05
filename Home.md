@@ -1,1 +1,1 @@
-Welcome to the 1038Training wiki!
+Welcome to the 1038Training wiki! Hopefully by the end of this you should have a basic understanding of object-oriented programming concepts.
