@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> You should follow the examples we provide in a practice file using VS code, which is a application that is commonly used to create programs. If you're using Controls laptops, they will have VS Code preinstalled. Otherwise, follow the instructions [here](https://frcdocs.wpi.edu/en/2020/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html) to get VS Code on your system.
+
 #  What is a Java Class
 Java is an object-oriented programming language. This means that it relies on classes that act as blueprints for objects. Java classes can contain both attributes and actions, which describes the information an object stores and how it can manipulate data.
 
@@ -5,7 +8,7 @@ We use classes in Java to instantiate objects, meaning we turn the Java class bl
 ## How to make the simplest class
 
 The important steps of making a simple Java class:
-  - Create a file called [name].java (.java is what the java compiler uses to recognize a file)
+  - Create a file called Main.java (.java is what the java compiler uses to recognize a java file)
   - Next you'll declare your class using the 'class' keyword
   - follow it with the same name as your file
   - add curly braces to outline the class
@@ -14,43 +17,42 @@ For example:
 
 
 ```java
-    class Main {
-        // Code
-    }
+class Main {
+    // Code
+}
 ```
 
 Code written between the curly braces are considered a part of the class.
 
-You should follow the examples we provide in a practice file using VS code.
-
 ## More complex Java Classes
 
-Currently our java class lacks an **accessor keyword** making it's accessor type `default`. This means that only things inside the same folder as our class can see and utilize it. Usually you want your classes to be **public** so that it can be seen and referenced, to do this write the `public` keyword before the class declaration.
+Currently our java class lacks an **accessor keyword**. An accessor keyword determines if your class is able to be accessed by other classes. Usually you want your classes to be `public` so that it can be seen and referenced, to do this write the `public` keyword before the class declaration.
 
 At this point `Main.java` is technically a perfectly fine Java class. However most Java classes also have both **attributes** (variables) and **actions** (methods).
 
 This class lacks a **main method**, the **action** used to start running all applications. Main methods have specific required keywords for the java compiler to recognize and find the method to begin running your program, a main method is written as `public static void main(String[] args) {}`.
 
 ```java
-    public class PantryApp{
-        public static CerealBox cerealBox; // An Attribute
-
+    public class Main {
         public static void main(String[] args) {
-           // the (main) method
+           System.out.println("Hello!");
         }
     }
 ```
-This class also contains a variable. We will talk more about variables in the variables chapter, for now all you need to know is that they are **attributes** that a class can have which describe the information a variable can hold.
+
+`System.out.println` prints the line of characters that is passed into it. If you now run this file, you will see the message `Hello!` appear.
 
 ## Constructors
-Constructors make an instance of the class. This is called instantiating.
+Constructors outline how to make a new instance of the class. An instance of a class is a new object with the type of the class you created an instance of. This is called instantiation.
+> [!NOTE]
+> The constructor doesn't make the instance itself, but provides the blueprint for the instance to be made.
 
 To instantiate a class, we use the declared constructor to create an object that includes the properties and methods of the class. Constructors are the bridge between a class and the instantiation of a class.
 
 
 ```java
-    public class CerealBox{
-        public CerealBox() {
+    public class Main{
+        public Main() {
         }
     }
 ```
