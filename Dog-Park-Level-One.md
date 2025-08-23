@@ -25,7 +25,7 @@ classDiagram
         +getCurrentCapacity() int
     }
 ```
-Your DogPark should have a maxCapacity and a currentCapacity to simulate the number of dogs in the park as well as the maximum number of dogs that are allowed in at a time. We want to limit the Main class’ way of interacting with the DogPark objects to be through methods to simulate the idea of dogs entering and leaving one at a time.
+Your DogPark should have a maxCapacity and a currentCapacity to simulate the number of dogs in the park as well as the maximum number of dogs that are allowed in at a time. We want the Main class to be able to instatiate two DogParks one using a default value, and the other using a given value. Then we want tolimit the Main class’ way of interacting with the DogPark objects to be through methods to simulate the idea of dogs entering and leaving one at a time.
 
 ## Apply DogPark in Main
 - Declare & Instantiate
