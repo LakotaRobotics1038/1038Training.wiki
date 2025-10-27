@@ -34,6 +34,11 @@ classDiagram
     }
     DogPark <|-- DogWaterPark
     WaterTheme <-- DogWaterPark
+    class Size {
+        SMALL,
+        MEDIUM,
+        LARGE
+    }
     class Animal {
         #String name
         #String gender
