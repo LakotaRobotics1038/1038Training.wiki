@@ -10,11 +10,10 @@ This is a four class exercise where we design and implement a Dog class that wil
 title: DogPark UML Level 2
 ---
 classDiagram
-   class Dog {
-       - 
-   }
+    class DogPark {
+        -String name
+        -int maxCapacity
+        -int currentCapacity
+        +DogPark(String name)
+        +DogPark(String name, int maxCapacity)
 ```
-
-
-
-  
