@@ -7,22 +7,68 @@ This is a nine class activity where we build and design a DogPark class that we 
 
 ```mermaid
 ---
-title: DogPark UML Level 1
+title: DogPark UML Level 3
 ---
 classDiagram
     class DogPark {
         -String name
+        -List<Dog> dogs
         -int maxCapacity
-        -int currentCapacity
-        +DogPark(String name)
         +DogPark(String name, int maxCapacity)
-        +addDog() void
-        +removeDog() void
-        +closeDogPark() void
+        +getName() void
+        +setName(String name) void
+        +getDogs() List<Dog>
+        +addDog(Dog dog) void
+        +addDogs(Dog[] dogs) void
+        +removeDog(Dog dog) void
+        +removeDogs(Dog[] dogs) void
+        +getMaxCapacity() void
+        +setMaxCapacity(int maxCapacity) void
+    }
+    class WaterTheme {
+        slide(Animal animal) void
+    }
+    class DogWaterPark {
+        +DogWaterPark(String name, int maxCapacity)
+        +slide(Animal animal) void
+    }
+    DogPark <|-- DogWaterPark
+    WaterTheme <-- DogWaterPark
+    class Animal {
+        #String name
+        #String gender
+        #int age
+        #UUID id
+        #Animal(String name, String gender, int age)
         +getName() String
         +setName(String name) void
-        +getMaxCapacity() int
-        +getCurrentCapacity() int
+        +getGender() String
+        +setGender(String gender) void
+        +getAge() int
+        +setAge(int age) void
+        +getUUID() UUID
+        +setUUID(UUID id) void
+        +hashCode() int
+        +equals(Object obj) boolean
+        +toString() String
     }
+    class Dog {
+        -Size size
+        -String breed
+        #Dog(String name, String gender, int age, Size size, String breed)
+        +getSize() Size
+        +setSize(Size size) void
+        +getBreed() String
+        +toString() String
+    }
+    Animal <|-- Dog
+    class Boxer {
+        +Boxer(String name, String gender, int age, Size size)
+    }
+    Dog <|-- Boxer
+    class Poodle {
+        +Poodle(String name, String gender, int age, Size size)
+    }
+    Dog <|-- Poodle
 ```
 Your DogPark should have a maxCapacity and a currentCapacity to simulate the number of dogs in the park as well as the maximum number of dogs that are allowed in at a time. We want the Main class to be able to instatiate two DogParks one using a default value, and the other using a given value. Then we want to limit the Main class’ way of interacting with the DogPark objects to be through methods to simulate the idea of dogs entering and leaving one at a time.
