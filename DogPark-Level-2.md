@@ -12,8 +12,10 @@ title: DogPark UML Level 2
 classDiagram
     class DogPark {
         -String name
-        -int maxCapacity
-        -int currentCapacity
+        -dogList : List<Dog>
         +DogPark(String name)
         +DogPark(String name, int maxCapacity)
+    }
+
+    class Dog {}
 ```
