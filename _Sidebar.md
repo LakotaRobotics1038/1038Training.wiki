@@ -8,7 +8,7 @@
 
 ### Module 1a — First Java code
 
-- [1.0 Primitives, Main, Constructors](1.0-‐-Primitives-Main-and-Constructors)
+- [1.0 Primitives, Main, Constructors](1.0-‐-Primitives,-Main,-and-Constructors)
 
 ### Module 1b — Dog Park concepts
 
