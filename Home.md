@@ -18,7 +18,7 @@ Welcome! By the end of this course you will understand **object-oriented program
 |:----------:|---------------|-------|
 | **0** | [0.1 Git and GitHub](0.1-Git-and-GitHub) | Clone, commit, push (starter course repo) |
 | — | [0 Getting Started](0-Getting-Started) | Install Java, VS Code, Classroom workflow |
-| 01 | [1.0 Primitives, Main, Constructors](1.0-‐-Primitives-Main-and-Constructors) | First program, explicit constructors |
+| 01 | [1.0 Primitives, Main, Constructors](1.0-‐-Primitives,-Main,-and-Constructors) | First program, explicit constructors |
 | 02 | [1.1 Java Classes](1.1-‐-Java-Classes) | Your first `Dog` class |
 | 03 | [1.2 Variables](1.2-‐-Variables) | Fields, enums, `Size` |
 | 04 | [1.3 Methods](1.3-‐-Methods) | Getters and setters |
